@@ -367,3 +367,35 @@ def test_relecture_28_11_rejette(article, titre):
 ])
 def test_relecture_28_11_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 29/11/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "CHANEL カンボンライン 手帳カバー"),
+    ("Chloé Paddington vintage", "Chloe クロエ　似 パディントン ハンドバッグ　y2k archve ギャル"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ マカダム トリオンフ ハンドバッグ柄 2枚セット"),
+    ("LV Keepall", "ルイヴィトン モングラム キーポル バンドリエール イヤホン型アクセサリー"),
+    ("LV Neverfull", "1円〜LOUIS VUITTON ルイヴィトン バッグ 3点まとめ ダミエアズール ネヴァーフル ヴェルニ アンティグア トートバッグ ハンドバッグ"),
+    ("Bottega Veneta wallet", "BOTTEGA VENETA ボッテガ・ヴェネタ 財布 ボックス+ダストバッグ"),
+    ("Chanel wallet", "シャネル マトラッセ風 フラップウォレット 長財布 ブラック ゴールド金具"),
+    ("Chanel wallet", "シャネル パスポートケース マトラッセ ココマーク キャビアスキン AP3791 CHANEL 財布 手帳カバー 黒"),
+    ("LV portefeuille (wallet)", "ルイヴィトン　箱　化粧箱　ボックス　保存袋　化粧袋　布袋　財布"),
+    ("Dior wallet", "ディオール 30 モンテイン カードホルダー カードウォレット"),
+])
+def test_relecture_29_11_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "CHANEL カンボンライン トートバッグ"),
+    ("Chloé Paddington vintage", "Chloe クロエ パディントン ハンドバッグ メタリックシルバー レザー カデナ 南京錠"),
+    ("Céline Macadam vintage Boston", "CELINE マカダム ミニボストン M12 ヴィンテージ"),
+    ("LV Keepall", "LOUIS VUITTON ルイヴィトン キーポル バンドリエール モノグラム"),
+    ("LV Neverfull", "C753 ルイヴィトン LOUIS VUITTON モノグラム ネヴァーフルPM トートバッグ 肩がけ M40155 シリアル MB2067"),
+    ("Bottega Veneta wallet", "【箱付き！】BOTTEGA VENETA イントレチャート 長財布"),
+    ("Chanel wallet", "国内正規品　シャネル財布　マトラッセ　カメリア ジップウォレット　ブラック　箱付 開運財布"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン ダミエ ポルトフォイユ サラ 長財布 N61734 ブラウン"),
+    ("Dior wallet", "Dior オブリーク ラウンドファスナー 長財布 箱付き"),
+])
+def test_relecture_29_11_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

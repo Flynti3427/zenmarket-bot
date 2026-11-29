@@ -110,7 +110,7 @@ articles:
     fil: keepall          # fil « keepall » dans le salon louis-vuitton
     recherches: [ルイヴィトン キーポル]
     doit_contenir: [キーポル, keepall]
-    exclure: [ナノ, XS, ミニ, ポーチ, 財布, キーポル用, キーポル付属品, ポワニエ, ハンドルホルダー, バンドリエール用, まとめ]   # sangle / poignée vendues seules ; バンドリエール用 : bandoulière seule ; まとめ : lots de plusieurs sacs
+    exclure: [ナノ, XS, ミニ, ポーチ, 財布, キーポル用, キーポル付属品, ポワニエ, ハンドルホルダー, バンドリエール用, まとめ, イヤホン]   # イヤホン : accessoire étui écouteurs ; sangle / poignée vendues seules ; バンドリエール用 : bandoulière seule ; まとめ : lots de plusieurs sacs
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [300, 350], moyen: [220, 250] }
@@ -119,7 +119,7 @@ articles:
   - nom: LV Neverfull
     recherches: [ルイヴィトン ネヴァーフル, ルイヴィトン ネバーフル]
     doit_contenir: [ネヴァーフル, ネバーフル, neverfull]
-    exclure: [ポーチのみ, 財布, ポーチ, オーガナイザー, ショール, バンドー, pouch]   # オーガナイザー : insert / organiseur vendu seul ; ショール : châle « My Neverfull » ; バンドー : bandeau « My Neverfull » ; pouch : pochette Neverfull seule
+    exclure: [ポーチのみ, 財布, ポーチ, オーガナイザー, ショール, バンドー, pouch, まとめ]   # まとめ : lot de plusieurs sacs ; オーガナイザー : insert / organiseur vendu seul ; ショール : châle « My Neverfull » ; バンドー : bandeau « My Neverfull » ; pouch : pochette Neverfull seule
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [400, 450], moyen: [280, 320] }
@@ -140,7 +140,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ]   # カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱]   # 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -246,7 +246,7 @@ articles:
   - nom: Chanel Cambon vintage
     recherches: [シャネル カンボンライン]
     doit_contenir: [カンボン, cambon]
-    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod]   # ipod : étui iPod Cambon
+    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳]   # ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
     prix_min_jpy: 10000
     profil: sac
     achat:   { moyen: 500 }
@@ -428,7 +428,7 @@ articles:
     doit_contenir: [マカダム, macadam]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, ボストン, bag]   # un vrai sac (pas vêtement, boutons de manchette, plaid…)
-    exclure: [財布, ポーチ, ゴールドバック, ノエビア]   # ゴールドバック(ル) : ceinture à boucle dorée ; ノエビア : cadeau promo Noevir
+    exclure: [財布, ポーチ, ゴールドバック, ノエビア, 枚セット]   # ゴールドバック(ル) : ceinture à boucle dorée ; ノエビア : cadeau promo Noevir ; 枚セット : lot d'objets plats « 2枚セット » (pas un sac)
     prix_min_jpy: 3000
     profil: sac
     achat:   { moyen: 150 }
@@ -464,7 +464,7 @@ articles:
   - nom: Chloé Paddington vintage
     recherches: [クロエ パディントン]
     doit_contenir: [パディントン, paddington]
-    exclure: [財布, ポーチ, コイン]   # コイン : porte-monnaie / porte-cartes
+    exclure: [財布, ポーチ, コイン, " 似 "]   # コイン : porte-monnaie / porte-cartes ; « 似 » : sac « ressemblant » (copie)
     prix_min_jpy: 5000
     profil: sac
     achat:   { moyen: 150 }
@@ -487,7 +487,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース]   # 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース]   # マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -499,7 +499,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ディオール, dior]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点]   # 財布2点 : lot de 2 portefeuilles de marques différentes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー]   # カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -559,7 +559,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ボッテガ, bottega]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風]   # « イントレチャート風 » : imitation du tressage, pas Bottega
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ]   # ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
     prix_min_jpy: 1000
     profil: petit
     achat: {}
