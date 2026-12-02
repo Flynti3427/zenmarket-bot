@@ -399,3 +399,39 @@ def test_relecture_29_11_rejette(article, titre):
 ])
 def test_relecture_29_11_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 02/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Bottega Veneta Cassette", "マ*フ様 ボッテガ ヴェネタ (Bottega veneta) カセット 二つ折"),
+    ("Céline Macadam vintage Boston", "1円 7点セット セリーヌ CELINE バッグ トート ショルダー マカダム柄 ヴィンテージ vintage ジャンク 山 まとめ 大量 レザー"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ マカダム柄 バッグ 10点セット まとめ売り ショルダーバッグ ハンドバッグ ボストンバッグ PVC トート クラッチ ブラウン"),
+    ("Céline Triomphe cuir", "セリーヌ CELINE ローファー 革靴 靴 シューズ レザー ホワイト 白 ゴールド トリオンフチェーン フラットシューズ"),
+    ("Fendi Baguette vintage Zucca", "未使用級 FENDI バゲットリング ズッカ　チェーン ゴールド"),
+    ("LV Keepall", "LOUIS VUITTON ルイ・ヴィトン ペーパーウェイト キーポル 置物 限定品 オブジェ ボストンバッグ型 真鍮 ゴールド ユニセックス 【中古】"),
+    ("Lady Dior classique", "クリスチャンディオールChristian Diorレディ ディオール カナージュ フォン ホルダー イエロー パテント 56-MA-0291"),
+    ("Sac Céline (autre modèle)", "ショルダーバッグ◆Vivienne 　PRADA　　CELINE　でお探しの方"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン 保存袋 財布 小物 3枚組 バラ売り可"),
+    ("Céline wallet", "Celine セリーヌ 財布 ボックス（スモールウォレット トリオンフ シャイニー カーフスキン）"),
+    ("Dior wallet", "レディディオール バッグ　 シャネル財布　 エルメス名刺入れ"),
+    ("Gucci wallet", "GUCCIマルチケース パスポート入れ カード入れ 財布GGスプリームキャンバス"),
+])
+def test_relecture_02_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Bottega Veneta Cassette", "BOTTEGA VENETA ボッテガヴェネタ カセット ショルダーバッグ パデッド レザー"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ Cマカダム ブラゾン ミニボストン ハンドバッグ"),
+    ("Céline Triomphe cuir", "美品 セリーヌ CELINE トリオンフ 2way ハンド ショルダー バッグ レザー レッド ゴールド 金具 Hand Shoulder Bag 90351209"),
+    ("Fendi Baguette vintage Zucca", "FENDI フェンディ ズッカ バゲット ショルダーバッグ"),
+    ("LV Keepall", "【良品】ルイ・ヴィトン モノグラム キーポル45 M41428 ボストンバッグ LOUIS VUITTON"),
+    ("Lady Dior classique", "■クリスチャンディオール■カナージュ レディディオール ハンドバッグ トート ブランド レディース WIM EX70-6"),
+    ("Sac Céline (autre modèle)", "CELINE セリーヌ バケットバッグ ショルダーバッグ"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン モノグラム ポルトフォイユ マルコ 二つ折り財布 小銭入れ付き【中古品】A21792RK"),
+    ("Céline wallet", "CELINE 二つ折り財布 ブラック×ブルー　箱付き"),
+    ("Dior wallet", "Dior ディオール カナージュ コンパクト財布 ベージュ系 箱・保存袋付き"),
+    ("Gucci wallet", "【箱・袋付】GUCCI グッチGGマーモント GGスプリーム 二つ折り財布"),
+])
+def test_relecture_02_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
