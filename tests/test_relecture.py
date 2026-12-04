@@ -435,3 +435,29 @@ def test_relecture_02_12_rejette(article, titre):
 ])
 def test_relecture_02_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 04/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel wallet", "マイケルコース♡ミニウォレット♡新品♡三つ折り財布♡CHANEL♡コンパクト"),
+    ("Chloé Marcie petit format", "Chloe(クロエ)MARCIE マーシー レザー フラグメント コインケース ブルー CHC22AP674I31【程度B】【カラーブルー】【取扱店舗BRING オンラインショップ】"),
+    ("Gucci Jackie vintage", "GUCCI グッチ GGキャンバス 手帳カバー ブラック ジャッキー金具　サイズ:は画像にて"),
+    ("LV Alma", "美品★LOUIS VUITTON ルイヴィトン アルマ 純正ショルダーストラップ"),
+    ("Sac Céline (autre modèle)", "Celine セリーヌ ボックス(16x16x6 5) + お買い物バッグ"),
+    ("Sac Céline (autre modèle)", "Celine セリーヌ ミニバック ボックス (21x21x6 5) + お買い物バッグ"),
+    ("Dior Book Tote", "トロッター柄　刺繍デザイン　ブックトート　定番ネイビー"),
+])
+def test_relecture_04_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel wallet", "【ほぼ未使用】シャネル CHANEL 折り財布 スモール フラップウォレット ラムスキン マトラッセ ブラック ココマーク"),
+    ("Chloé Marcie petit format", "【中古】Chlo クロエ マーシー ミディアム ハンドバッグ レザー ライトグレー系 グレージュ系 レディース イタリア製 鑑定済み B3-16"),
+    ("Gucci Jackie vintage", "★GUCCI【グッチ】ジャッキーハンドバッグ キャンバス GG柄 ブラック 美品"),
+    ("LV Alma", "売り切り！LOUIS VUITTON ルイヴィトン アルマBB モノグラム ICチップ内蔵 2021年以降製造 現行 2WAY ショルダー パドロック付"),
+    ("Sac Céline (autre modèle)", "CELINE セリーヌ クラッチバッグ/セカンドバッグ レザー ホワイト/ブラウン系 ヴィンテージ[OK04119]"),
+    ("Dior Book Tote", "210490★1円スタート★Christian Dior クリスチャンディオール 中極美品 ブックトート ミディアム オブリーク ハンドバッグ トートバッグ"),
+])
+def test_relecture_04_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

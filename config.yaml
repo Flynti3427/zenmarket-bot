@@ -167,7 +167,7 @@ articles:
   - nom: LV Alma
     recherches: [ルイヴィトン アルマ]
     doit_contenir: [アルマ, alma]
-    exclure: [財布, ポーチ, スノードーム, 置物]   # スノードーム / 置物 : boule à neige décorative « Alma »
+    exclure: [財布, ポーチ, スノードーム, 置物, 純正ショルダーストラップ]   # スノードーム / 置物 : boule à neige décorative « Alma » ; 純正ショルダーストラップ : bandoulière vendue seule
     prix_min_jpy: 8000
     profil: sac
     achat:   { tres_bon: [200, 250], moyen: [150, 200] }
@@ -187,7 +187,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方]   # でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ]   # お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -291,7 +291,7 @@ articles:
   - nom: Gucci Jackie vintage
     recherches: [グッチ ジャッキー]
     doit_contenir: [ジャッキー, jackie]
-    exclure: [財布, ポーチ, ウォレット]   # ウォレット = portefeuille Jackie, pas le sac
+    exclure: [財布, ポーチ, ウォレット, 手帳カバー]   # ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
     prix_min_jpy: 8000
     profil: sac
     achat:   { moyen: 400 }
@@ -363,6 +363,8 @@ articles:
   - nom: Dior Book Tote
     recherches: [ディオール ブックトート]
     doit_contenir: [ブックトート, book tote]
+    doit_contenir_aussi:
+      - [ディオール, dior]   # la marque doit figurer (sinon tote « style » brodé)
     exclure: [ポーチ, 財布]
     prix_min_jpy: 20000
     profil: sac
@@ -455,7 +457,7 @@ articles:
   - nom: Chloé Marcie petit format
     recherches: [クロエ マーシー]
     doit_contenir: [マーシー, marcie]
-    exclure: [財布, ポーチ, ウォレット]   # ウォレット : portefeuille Marcie
+    exclure: [財布, ポーチ, ウォレット, コインケース]   # ウォレット : portefeuille Marcie ; コインケース : porte-monnaie
     prix_min_jpy: 8000
     profil: sac
     achat:   { moyen: 200 }
@@ -487,7 +489,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース]   # マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース]   # マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
