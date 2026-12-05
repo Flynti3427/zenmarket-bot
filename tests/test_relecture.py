@@ -461,3 +461,33 @@ def test_relecture_04_12_rejette(article, titre):
 ])
 def test_relecture_04_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 05/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Bottega Veneta Cassette", "BOTTEGA VENETA カセット　グリーン　お札入れ　レザー"),
+    ("Bottega Veneta Cassette", "BOTTEGA VENETA DAIKI TSUNETA SUNDANCE 限定カセットテープ　3本セット"),
+    ("Chanel Cambon vintage", "✅CHANEL カンボンライン オーガナイザーココマーク ラムスキン マトラッセ"),
+    ("Fendi Baguette vintage Zucca", "【極美品】フェンディ ズッカ ブレスレット　バゲット 喜平 FF シルバー"),
+    ("Fendi Baguette vintage Zucca", "FENDI バゲットフラグメントケース ズッカ ゴールド金具 本革 8M0423"),
+    ("Gucci sac vintage toile GG", "​【希少】オールドGUCCI GGキャンバス 二つ折り 長札入れ ブラック"),
+    ("LV Speedy", "ルイヴィトン　純正　スピーディー25 ヌメ革　ショルダーストラップ　鍵２本付"),
+    ("Sac Céline (autre modèle)", "セリーヌ　毛100% バックリボン ニット ネイビー S"),
+    ("LV portefeuille (wallet)", "ルイヴィトン　長財布ケース 約22×13.5×5㌢"),
+    ("LV portefeuille (wallet)", "ルイヴィトン　長財布　専用袋と長財布が入っていたケース"),
+])
+def test_relecture_05_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Bottega Veneta Cassette", "極美品 希少色 ボッテガヴェネタ BOTTEGA VENETA カセット"),
+    ("Chanel Cambon vintage", "CHANEL カンボンライン ショルダーバッグ"),
+    ("Gucci sac vintage toile GG", "美品 オールドグッチ キャンバス ショルダーバッグ マイクロGG ネイビー"),
+    ("LV Speedy", "LOUIS VUITTON ルイヴィトン モノグラム スピーディ30 USA製 紙タグ ヴィンテージ"),
+    ("Sac Céline (autre modèle)", "CELINE クラッチバッグ ホワイト"),
+    ("LV portefeuille (wallet)", "Louis Vuitton　長財布 エピ ジッピーオーガナイザー 型押しレザー"),
+    ("LV portefeuille (wallet)", "ルイヴィトン 長財布 モノグラム ポシェット ポルトモネ クレディ 2つ折"),
+])
+def test_relecture_05_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

@@ -128,7 +128,7 @@ articles:
   - nom: LV Speedy
     recherches: [ルイヴィトン スピーディ]
     doit_contenir: [スピーディ, speedy]
-    exclure: [ナノ, ミニ, 財布, ポーチ, まとめ, ポルトクレ, 時計, ブレスレット]   # まとめ : lots de plusieurs sacs ; ポルトクレ : porte-clés ; 時計 : montre ; ブレスレット : bracelet
+    exclure: [ナノ, ミニ, 財布, ポーチ, まとめ, ポルトクレ, 時計, ブレスレット, ヌメ革 ショルダーストラップ]   # ヌメ革 ショルダーストラップ : bandoulière vendue seule ; まとめ : lots de plusieurs sacs ; ポルトクレ : porte-clés ; 時計 : montre ; ブレスレット : bracelet
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [400, 450], moyen: [200, 220] }
@@ -140,7 +140,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組]   # 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース]   # 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -187,7 +187,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ]   # お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット]   # ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -246,7 +246,7 @@ articles:
   - nom: Chanel Cambon vintage
     recherches: [シャネル カンボンライン]
     doit_contenir: [カンボン, cambon]
-    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳]   # ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
+    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー]   # オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
     prix_min_jpy: 10000
     profil: sac
     achat:   { moyen: 500 }
@@ -309,7 +309,7 @@ articles:
   - nom: Gucci sac vintage toile GG
     recherches: [オールドグッチ GGキャンバス バッグ]
     doit_contenir: [gg]
-    exclure: [財布, ジャッキー, ディオニュソス, ポーチ, まとめ, コインケース]   # まとめ : lots de sacs ; コインケース : porte-monnaie
+    exclure: [財布, ジャッキー, ディオニュソス, ポーチ, まとめ, コインケース, 札入れ]   # まとめ : lots de sacs ; コインケース : porte-monnaie ; 札入れ : portefeuille (長札入れ)
     prix_min_jpy: 2000
     profil: sac
     achat:   { moyen: 100 }
@@ -374,7 +374,7 @@ articles:
   - nom: Fendi Baguette vintage Zucca
     recherches: [フェンディ バゲット ズッカ]
     doit_contenir: [バゲット, baguette]
-    exclure: [ママ, マンマ, ポーチ, 財布, バゲットリング]   # バゲットリング : bague Baguette (bijou)
+    exclure: [ママ, マンマ, ポーチ, 財布, バゲットリング, ブレスレット, フラグメントケース]   # バゲットリング : bague Baguette (bijou) ; ブレスレット : bracelet ; フラグメントケース : porte-cartes
     prix_min_jpy: 10000
     profil: sac
     achat:   { moyen: 300 }
@@ -410,7 +410,7 @@ articles:
   - nom: Bottega Veneta Cassette
     recherches: [ボッテガヴェネタ カセット]
     doit_contenir: [カセット, cassette]
-    exclure: [財布, ポーチ, ウォレット, ジップアラウンド, カードケース, コインケース, フラグメントケース, 小銭入れ, パスケース, 二つ折り, 三つ折り, ラウンドファスナー, コインパース, ベルト, 二つ折]   # 二つ折 : wallet « 二つ折 » sans り ; コインパース, ベルト : porte-monnaie, ceinture ; 三つ折り : wallet Cassette
+    exclure: [財布, ポーチ, ウォレット, ジップアラウンド, カードケース, コインケース, フラグメントケース, 小銭入れ, パスケース, 二つ折り, 三つ折り, ラウンドファスナー, コインパース, ベルト, 二つ折, お札入れ, カセットテープ]   # お札入れ : porte-billets ; カセットテープ : cassettes audio ; 二つ折 : wallet « 二つ折 » sans り ; コインパース, ベルト : porte-monnaie, ceinture ; 三つ折り : wallet Cassette
     prix_min_jpy: 15000
     profil: sac
     achat:   { moyen: 350 }
