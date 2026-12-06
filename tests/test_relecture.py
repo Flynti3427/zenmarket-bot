@@ -491,3 +491,33 @@ def test_relecture_05_12_rejette(article, titre):
 ])
 def test_relecture_05_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 06/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Camera Bag vintage", "【 新品 未開封 】 LIMS　メタルグリップ 本革 カメラハーフケース　LC-Q2DBR1"),
+    ("Céline Triomphe cuir", "CELINE セリーヌ トリオンフ カードホルダー カードケース トリオンフ"),
+    ("Lady Dior classique", "N210-N46-1668 ◎ Christian Dior ディオール レディ ディオール Lady Dior D90-100 L/QZ 現状品③◎新宿"),
+    ("LV Alma", "1円 まとめ売り LOUIS VUITTON ルイヴィトン モノグラム アルマ ハンドバッグ ミニボストン M53151 6点セット 116101"),
+    ("Sac Céline (autre modèle)", "PRADA プラダ GUCCI グッチ CELINE セリーヌ ジャンク 15点 ブランド バッグ セット まとめ売り レザー PVC ナイロン キャンバス 111445Y"),
+    ("Chanel wallet", "CHANEL 長財布　ボックス　ラッピング"),
+    ("Céline wallet", "セリーヌ名刺入れ　カード入れ セリーヌ財布"),
+    ("Lot portefeuilles marques", "未開封/3種まとめ売り) 呪術廻戦 懐玉・玉折 祓本 メンソーレ沖縄 薬手帳ケース パスポート/財布/キーケース/カードケース 五条 悟 夏油 傑 グッズ"),
+    ("Lot portefeuilles marques", "雑誌付録　レディース バッグ 、財布‥大量まとめ売　17点程　商品追加有り‼︎"),
+])
+def test_relecture_06_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Camera Bag vintage", "1円【良品】CHANEL シャネル マトラッセ ココマーク ショルダーバッグ カメラバッグ ミニバッグ レザー ブラック 黒 ヴィンテージ シール有"),
+    ("Céline Triomphe cuir", "激レア品 CELINE 2wayショルダーバッグ トリオンフチェーン レザー"),
+    ("Lady Dior classique", "Christian Dior クリスチャンディオール レディディオール カナージュ 2WAY レザー ハンドバッグ ショルダーバッグ 黒 ゴールド金具 EW0927"),
+    ("LV Alma", "LOUIS VUITTON ルイヴィトン モノグラム アルマBB M53152 ショルダーバッグ ハンドバッグ"),
+    ("Sac Céline (autre modèle)", "中古◆セリーヌ サークルハンドルバッグ ミニトート 水色 CELINE【AFE10】"),
+    ("Chanel wallet", "CHANEL◆ココマトラッセキャビア2つ折り財布/レザー/KHK/レディース/ap3055箱有"),
+    ("Céline wallet", "【極美品】セリーヌ CELINE Cマカダム サルキー 馬車柄 長財布 茶 黒"),
+    ("Lot portefeuilles marques", "ハイブランド 財布 小物 5点 まとめ売りchanel gucci fendi"),
+])
+def test_relecture_06_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

@@ -167,7 +167,7 @@ articles:
   - nom: LV Alma
     recherches: [ルイヴィトン アルマ]
     doit_contenir: [アルマ, alma]
-    exclure: [財布, ポーチ, スノードーム, 置物, 純正ショルダーストラップ]   # スノードーム / 置物 : boule à neige décorative « Alma » ; 純正ショルダーストラップ : bandoulière vendue seule
+    exclure: [財布, ポーチ, スノードーム, 置物, 純正ショルダーストラップ, まとめ]   # まとめ : lot de plusieurs articles (6点セット) ; スノードーム / 置物 : boule à neige décorative « Alma » ; 純正ショルダーストラップ : bandoulière vendue seule
     prix_min_jpy: 8000
     profil: sac
     achat:   { tres_bon: [200, 250], moyen: [150, 200] }
@@ -187,7 +187,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット]   # ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ]   # まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -255,6 +255,8 @@ articles:
   - nom: Chanel Camera Bag vintage
     recherches: [シャネル カメラバッグ]
     doit_contenir: [カメラ, camera]
+    doit_contenir_aussi:
+      - [シャネル, chanel]   # la marque doit être dans le titre (étui d'appareil photo LIMS « カメラハーフケース »)
     exclure: [ポーチ, 財布]
     prix_min_jpy: 20000
     profil: sac
@@ -354,7 +356,7 @@ articles:
   - nom: Lady Dior classique
     recherches: [レディディオール]
     doit_contenir: [レディディオール, レディ ディオール, lady dior]
-    exclure: [財布, ミニ, マイクロ, ポーチ, iphone, コインケース, フラグメントケース, フォンホルダー, カードホルダー, カードケース, キーケース, ウォレット, スマホ, フォン ホルダー]   # スマホ : accessoires de téléphone ; フォン ホルダー : porte-téléphone (écrit avec espace)
+    exclure: [財布, ミニ, マイクロ, ポーチ, iphone, コインケース, フラグメントケース, フォンホルダー, カードホルダー, カードケース, キーケース, ウォレット, スマホ, フォン ホルダー, L/QZ]   # L/QZ : montre quartz dame « Lady Dior D90-100 » ; スマホ : accessoires de téléphone ; フォン ホルダー : porte-téléphone (écrit avec espace)
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -439,7 +441,7 @@ articles:
   - nom: Céline Triomphe cuir
     recherches: [セリーヌ トリオンフ レザー バッグ]
     doit_contenir: [トリオンフ, triomphe]
-    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ]   # ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
+    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース]   # カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -489,7 +491,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース]   # マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス]   # 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -573,7 +575,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [セリーヌ, celine, céline, トリオンフ]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス]   # 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ]   # 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -625,7 +627,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト]   # ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録]   # グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}
