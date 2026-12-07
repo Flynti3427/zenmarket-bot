@@ -521,3 +521,28 @@ def test_relecture_06_12_rejette(article, titre):
 ])
 def test_relecture_06_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 07/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Lot portefeuilles LV", "ルイヴィトン 保存袋 6枚セット 大小 巾着 布袋 バッグ 財布 まとめ売り"),
+    ("Céline Triomphe cuir", "CELINE トリオンフ カーフスキン レザー ジップアラウンド ウォ 送料無料"),
+    ("Dior Saddle vintage Oblique", "Saddle bag"),
+    ("Bottega Veneta wallet", "【訳あり】ボッテガヴェネタ トミーヒルフィガー 長財布 メンズ　ブラック"),
+    ("Céline wallet", "CELINE フラグメントケース　トリオンフ　ブラック　財布　カードホルダー"),
+    ("Chanel wallet", "CHANEL ピンク キルティング カードホルダー カードウォレット"),
+])
+def test_relecture_07_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Lot portefeuilles LV", "LOUIS VUITTON ルイヴィトン モノグラム ダミエ 財布 小物 3点"),
+    ("Céline Triomphe cuir", "CELINE トリオンフ ショルダーバッグ ブラック"),
+    ("Dior Saddle vintage Oblique", "Christian Dior　トロッター　 サドルバッグ　ワンショルダー"),
+    ("Bottega Veneta wallet", "BOTTEGA VENETA イントレチャート 長財布 ダークブラウン"),
+    ("Céline wallet", "CELINE トリオンフ スモール フラップ ウォレット 三つ折り 付属品付き"),
+    ("Chanel wallet", "CHANEL キャビアスキン マトラッセ 長財布"),
+])
+def test_relecture_07_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

@@ -347,6 +347,8 @@ articles:
   - nom: Dior Saddle vintage Oblique
     recherches: [ディオール サドルバッグ]
     doit_contenir: [サドル, saddle]
+    doit_contenir_aussi:
+      - [ディオール, dior, オブリーク, oblique, トロッター]   # « Saddle bag » sans marque
     exclure: [財布, カードケース, ポーチ]
     prix_min_jpy: 20000
     profil: sac
@@ -441,7 +443,7 @@ articles:
   - nom: Céline Triomphe cuir
     recherches: [セリーヌ トリオンフ レザー バッグ]
     doit_contenir: [トリオンフ, triomphe]
-    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース]   # カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
+    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド]   # ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -491,7 +493,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス]   # 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー]   # カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -563,7 +565,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ボッテガ, bottega]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ]   # ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ, トミーヒルフィガー]   # トミーヒルフィガー : wallet Tommy Hilfiger avec « ボッテガヴェネタ » en mot-clé ; ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -575,7 +577,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [セリーヌ, celine, céline, トリオンフ]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ]   # 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ, フラグメントケース]   # フラグメントケース : porte-cartes ; 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -614,7 +616,7 @@ articles:
     doit_contenir_aussi:
       - [財布, ウォレット, wallet]
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ]
+    exclure: [ポーチ, 枚セット]   # 枚セット : lot de dustbags « 保存袋 6枚セット »
     prix_min_jpy: 3000
     profil: lot
     achat: {}
