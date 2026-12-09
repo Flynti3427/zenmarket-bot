@@ -90,9 +90,12 @@ jobs:
         run: |
           attente=$(( 900 - ( $(date +%s) - DEBUT ) ))
           if [ "$attente" -gt 0 ]; then echo "Pause de ${attente}s avant le tour suivant"; sleep "$attente"; fi
+          # Un tour en attente depuis plus d'1 h est un « fantôme » bloqué chez GitHub : on l'ignore,
+          # sinon la chaîne ne repart jamais (incident du 07/12).
           deja=0
           for statut in queued pending waiting requested; do
-            n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/bot.yml/runs?status=${statut}&per_page=1" -q '.total_count' || echo 0)
+            n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/bot.yml/runs?status=${statut}&per_page=20" \
+                -q '[.workflow_runs[] | select((now - (.created_at | fromdateiso8601)) < 3600)] | length' || echo 0)
             deja=$(( deja + n ))
           done
           if [ "$deja" -gt 0 ]; then
