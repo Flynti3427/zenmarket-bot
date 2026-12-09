@@ -606,3 +606,26 @@ def test_alerte_a_1h_de_la_fin_garde_le_rappel_30min(tmp_path, monkeypatch):
     vrai = _t.time
     monkeypatch.setattr("time.time", lambda: vrai() + 3600 - 20 * 60)
     assert bot.rappels_encheres() == 1
+
+
+def test_prix_achat_conseille_du_tableau(tmp_path):
+    """L'alerte affiche la fourchette d'achat du tableau pour l'état estimé."""
+    from bot.discord_v2 import payload_v2
+    a = _alerte(tmp_path)
+    assert a["achat_tableau"] == [400, 450]  # LV Speedy, colonne 8/10 du tableau
+    texte = _textes(payload_v2(a)["components"][0])
+    assert "🎯 **Prix d'achat conseillé (tableau, 8/10) : 400-450 €**" in texte
+
+
+def test_prix_achat_conseille_positions():
+    from bot.discord_v2 import ligne_achat_conseille
+    base = {"etat": "moyen", "achat_tableau": [200, 220], "achat_vise": [200, 450]}
+    assert "🔥 sous la fourchette" in ligne_achat_conseille({**base, "cout": {"total": 150}})
+    assert "✅ dans la fourchette" in ligne_achat_conseille({**base, "cout": {"total": 210}})
+    assert "⚠️ 80 € au-dessus" in ligne_achat_conseille({**base, "cout": {"total": 300}})
+    assert "(tableau, 5/10) : 200-220 €" in ligne_achat_conseille({**base, "cout": {"total": 300}})
+    sans = ligne_achat_conseille({"etat": "mauvais", "achat_tableau": None, "achat_vise": [200, 450],
+                                  "cout": {"total": 300}})
+    assert "pas de prix état mauvais dans le tableau (ton max : 450 €)" in sans
+    assert ligne_achat_conseille({"etat": "moyen", "achat_tableau": None, "achat_vise": None,
+                                  "cout": {"total": 300}}) is None

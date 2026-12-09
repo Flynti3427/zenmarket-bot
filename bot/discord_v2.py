@@ -55,6 +55,26 @@ def _separateur() -> dict:
     return {"type": 14, "divider": True, "spacing": 1}
 
 
+NOTES_ETAT = {"tres_bon": "8/10", "moyen": "5/10", "mauvais": "état mauvais"}
+
+
+def ligne_achat_conseille(a: dict) -> str | None:
+    """« 🎯 Prix d'achat conseillé (tableau, 8/10) : 400-450 € · 🔥 sous la fourchette »."""
+    tableau, vise, total = a.get("achat_tableau"), a.get("achat_vise"), a["cout"]["total"]
+    note = NOTES_ETAT.get(a.get("etat"), "")
+    if tableau:
+        if total < tableau[0]:
+            pos = "🔥 sous la fourchette"
+        elif total <= tableau[1]:
+            pos = "✅ dans la fourchette"
+        else:
+            pos = f"⚠️ {eur(total - tableau[1])} au-dessus"
+        return f"🎯 **Prix d'achat conseillé (tableau, {note}) : {fourchette(tableau)}** · {pos}"
+    if vise:
+        return f"🎯 Prix d'achat conseillé : pas de prix {note} dans le tableau (ton max : {eur(vise[1])})"
+    return None
+
+
 def payload_v2(a: dict, meilleure: bool = False) -> dict:
     c, vise = a["cout"], a.get("achat_vise")
     if a.get("sans_limite"):
@@ -88,6 +108,9 @@ def payload_v2(a: dict, meilleure: bool = False) -> dict:
     lignes.append(f"{icone} **État : {a['etat_libelle'].capitalize()}**")
     if a.get("vendeur_avis"):
         lignes.append(f"👤 Vendeur : {a['vendeur_avis']} avis · {a['vendeur_positif_pct']} % positifs")
+    conseil = ligne_achat_conseille(a)
+    if conseil:
+        lignes.append(conseil)
     lignes.append("")
     total = f"📦 **Total livré en France : {eur(c['total'])}**"
     if vise:

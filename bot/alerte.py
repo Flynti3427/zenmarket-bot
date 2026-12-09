@@ -45,6 +45,7 @@ def construire(article: Article, l: Listing, est: Estimation, etat: str, raison:
             "total": est.cout_total_eur,
         },
         "achat_vise": list(est.achat_vise) if est.achat_vise else None,
+        "achat_tableau": achat_tableau(article, etat),
         "sous_fourchette": est.sous_la_fourchette,
         "revente": list(est.revente) if est.revente else None,
         "marge": list(est.profit) if est.profit else None,
@@ -56,6 +57,17 @@ def construire(article: Article, l: Listing, est: Estimation, etat: str, raison:
         "fil": article.fil,
         "sans_limite": article.sans_limite,
     }
+
+
+def achat_tableau(article: Article, etat: str) -> Optional[list]:
+    """Fourchette d'achat conseillée du tableau pour l'état estimé (sans le seuil unique).
+
+    Comme pour le seuil d'alerte, un 8/10 sans prix reprend celui du 5/10.
+    """
+    f = article.achat.get(etat)
+    if f is None and etat == "tres_bon":
+        f = article.achat.get("moyen")
+    return list(f) if f else None
 
 
 def ecart_prix_habituel(a: dict) -> Optional[int]:
