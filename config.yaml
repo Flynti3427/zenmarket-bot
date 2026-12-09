@@ -110,7 +110,7 @@ articles:
     fil: keepall          # fil « keepall » dans le salon louis-vuitton
     recherches: [ルイヴィトン キーポル]
     doit_contenir: [キーポル, keepall]
-    exclure: [ナノ, XS, ミニ, ポーチ, 財布, キーポル用, キーポル付属品, ポワニエ, ハンドルホルダー, バンドリエール用, まとめ, イヤホン, 置物, ペーパーウェイト]   # 置物, ペーパーウェイト : presse-papier Keepall ; イヤホン : accessoire étui écouteurs ; sangle / poignée vendues seules ; バンドリエール用 : bandoulière seule ; まとめ : lots de plusieurs sacs
+    exclure: [ナノ, XS, ミニ, ポーチ, 財布, キーポル用, キーポル付属品, ポワニエ, ハンドルホルダー, バンドリエール用, まとめ, イヤホン, 置物, ペーパーウェイト, ヌメ革製]   # ヌメ革製 : bandoulière en cuir vendue seule ; 置物, ペーパーウェイト : presse-papier Keepall ; イヤホン : accessoire étui écouteurs ; sangle / poignée vendues seules ; バンドリエール用 : bandoulière seule ; まとめ : lots de plusieurs sacs
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [300, 350], moyen: [220, 250] }
@@ -149,7 +149,7 @@ articles:
   - nom: LV Noé
     recherches: [ルイヴィトン ノエ]
     doit_contenir: [ノエ, noe, noé]
-    exclure: [ネオノエ, ノエル, ポーチ, 財布]
+    exclure: [ネオノエ, ノエル, ポーチ, 財布, ヒモ]   # ヒモ : cordon de serrage vendu seul
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [250, 300], moyen: [220, 250] }
@@ -167,7 +167,7 @@ articles:
   - nom: LV Alma
     recherches: [ルイヴィトン アルマ]
     doit_contenir: [アルマ, alma]
-    exclure: [財布, ポーチ, スノードーム, 置物, 純正ショルダーストラップ, まとめ]   # まとめ : lot de plusieurs articles (6点セット) ; スノードーム / 置物 : boule à neige décorative « Alma » ; 純正ショルダーストラップ : bandoulière vendue seule
+    exclure: [財布, ポーチ, スノードーム, 置物, 純正ショルダーストラップ, まとめ, ブレスレット]   # ブレスレット : bracelet « Brasse Alma » ; まとめ : lot de plusieurs articles (6点セット) ; スノードーム / 置物 : boule à neige décorative « Alma » ; 純正ショルダーストラップ : bandoulière vendue seule
     prix_min_jpy: 8000
     profil: sac
     achat:   { tres_bon: [200, 250], moyen: [150, 200] }
@@ -246,7 +246,7 @@ articles:
   - nom: Chanel Cambon vintage
     recherches: [シャネル カンボンライン]
     doit_contenir: [カンボン, cambon]
-    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー]   # オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
+    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー, ブレスレット, ラウンドファスナー]   # ブレスレット : bracelet ; ラウンドファスナー : portefeuille zippé ; オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
     prix_min_jpy: 10000
     profil: sac
     achat:   { moyen: 500 }
@@ -349,7 +349,7 @@ articles:
     doit_contenir: [サドル, saddle]
     doit_contenir_aussi:
       - [ディオール, dior, オブリーク, oblique, トロッター]   # « Saddle bag » sans marque
-    exclure: [財布, カードケース, ポーチ]
+    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ]   # コインケース / 小銭入れ : porte-monnaie Saddle
     prix_min_jpy: 20000
     profil: sac
     achat:   { moyen: 500 }
@@ -434,7 +434,7 @@ articles:
     doit_contenir: [マカダム, macadam]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, ボストン, bag]   # un vrai sac (pas vêtement, boutons de manchette, plaid…)
-    exclure: [財布, ポーチ, ゴールドバック, ノエビア, 枚セット, まとめ]   # まとめ : lots de 7 à 10 sacs ; ゴールドバック(ル) : ceinture à boucle dorée ; ノエビア : cadeau promo Noevir ; 枚セット : lot d'objets plats « 2枚セット » (pas un sac)
+    exclure: [財布, ポーチ, ゴールドバック, ノエビア, 枚セット, まとめ, ベルト]   # ベルト : ceinture Macadam ; まとめ : lots de 7 à 10 sacs ; ゴールドバック(ル) : ceinture à boucle dorée ; ノエビア : cadeau promo Noevir ; 枚セット : lot d'objets plats « 2枚セット » (pas un sac)
     prix_min_jpy: 3000
     profil: sac
     achat:   { moyen: 150 }
@@ -493,7 +493,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー]   # カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴]   # チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}

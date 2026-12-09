@@ -546,3 +546,33 @@ def test_relecture_07_12_rejette(article, titre):
 ])
 def test_relecture_07_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 09/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("LV Keepall", "10H015LOUIS VUITTON  ルイ・ヴィトン キーポル バンドリエール ヌメ革製 肩当付 長さ調節可能 ショルダーストラップ 中古"),
+    ("LV Alma", "LOUIS VUITTON ルイヴィトン ブラスレ・アルマ M6220 ブラウン モノグラム ブレスレット レディース 【中古】 12612K75"),
+    ("LV Noé", "★A6309 未使用 ルイヴィトン ノエ ヌメ革 ヒモ LOUIS VUITTON レディース★"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ ベルト マカダム トリオンフ バックル"),
+    ("Chanel Cambon vintage", "限定お値下げ中★CHANEL　カンボンライン　ブレスレット　シャネルアクセサリー"),
+    ("Chanel Cambon vintage", "正規品　CHANELカンボンライン　マトラッセラウンドファスナー　ブラック"),
+    ("Dior Saddle vintage Oblique", "未使用 展示品 クリスチャン ディオール Christian Dior トロッター サドル コインケース 小銭入れ キャンバス ブルー 90346944"),
+    ("Chanel wallet", "シャネル(Chanel) シャネル 財布・ショルダーウォレット マトラッセ チェーンショルダー キャビアスキン ブラック レディース"),
+    ("Chanel wallet", "CHANEL シャネル ドーヴィル チェーンショルダーバッグ ウォレット ピンク"),
+    ("Chanel wallet", "新品　LASIEM 長財布 ダークシルバー&CHANELの巾着"),
+    ("Chanel wallet", "(正規品)Dior ディオール 靴 MARY JANE メリージェーン 出品 / Dior ディオール バッグ、Dior ディオール 財布、ブランド 靴、CHANEL シャネル、Hermes エルメス、PRADA プラダ"),
+])
+def test_relecture_09_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV Keepall", "★極美品★ LOUIS VUITTON ルイヴィトン キーポル45 バンドリエール モノグラム ボストンバッグ ハンドバッグ ショルダーストラップ"),
+    ("LV Alma", "1円 美品 LOUIS VUITTON ルイヴィトン モノグラム アルマPM ハンドバッグ ミニボストン M53151"),
+    ("LV Noé", "LOUIS VUITTON エピ ノエ ショルダーバッグ イエロー"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ ショルダーバッグ マカダム トリオンフ"),
+    ("Chanel Cambon vintage", "CHANEL カンボンライン トートバッグ ブラック"),
+    ("Chanel wallet", "シャネル CHANEL ラウンド長財布 2.55 シェブロン スタッズ ラムスキン（羊革） レディース"),
+])
+def test_relecture_09_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
