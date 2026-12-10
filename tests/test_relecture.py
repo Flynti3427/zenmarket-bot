@@ -576,3 +576,30 @@ def test_relecture_09_12_rejette(article, titre):
 ])
 def test_relecture_09_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 10/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "CHANEL カンボンライン 二つ折り コンパクトウォレット がま口 ブラック"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ マカダム柄 ガーメントバッグ ガーメントケース"),
+    ("Sac Céline (autre modèle)", "【レア・美品】CELINE セリーヌ × NOEVIR ノエビア コラボ Cサルキー キャンバス レザー トート ハンドバッグ オールドセリーヌ"),
+    ("Chanel wallet", "シャネル シリアルシール付 キャビアスキン レザー 2WAY チェーン ショルダーバッグ 斜め掛け 財布 クラッチ レディース BCM FE17-5【中古】"),
+    ("Chanel wallet", "シャネル ココマーク マトラッセ ボーイシャネル 斜め掛け チェーン ウォレット ショルダーバッグ AP1117 ブラック ゴールド金具 キャビアスキン レディース CHANEL【1-0279339】"),
+    ("Chanel wallet", "★3日以内返品可★ 美品 CHANEL シャネル マトラッセ クラシック チェーン ミニウォレット AP0238 2wayショルダーバッグ グリーン キャビアスキン レディース"),
+    ("Chanel wallet", "【6oa0852-h】シャネル ショルダーウォレット マトラッセ ブリリアント パテントレザー ブラック シルバー金具【中古】レディース"),
+    ("Chanel wallet", "CHANEL／UT70XUNC／フラグメントケース／小物／財布／ブラック／スムースレザー"),
+    ("Chloé wallet", "Chloe クロエ センス カードホルダー ブラック カード財布"),
+])
+def test_relecture_10_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "CHANEL カンボンライン トートバッグ ブラック"),
+    ("Céline Macadam vintage Boston", "CELINE セリーヌ マカダム ボストンバッグ ハンドバッグ"),
+    ("Sac Céline (autre modèle)", "CELINE セリーヌ サークルハンドル ハンドバッグ ブラック"),
+    ("Chanel wallet", "【中古】シャネル クラシック スモール フラップ ウォレット AP0230 ブルー /キャビアスキン/マトラッセ/三つ折り財布/コンパクトウォレット/ゴールド金具/CHANEL"),
+    ("Chloé wallet", "【Chloe】クロエ 箱・保存袋付き リリィ 長財布 レザー リボン金具 ラウンドファスナー ロゴ ゴールド金具 札入れ カードポケット ブラック"),
+])
+def test_relecture_10_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
