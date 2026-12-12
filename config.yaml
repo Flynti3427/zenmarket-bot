@@ -246,7 +246,7 @@ articles:
   - nom: Chanel Cambon vintage
     recherches: [シャネル カンボンライン]
     doit_contenir: [カンボン, cambon]
-    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー, ブレスレット, ラウンドファスナー, ウォレット]   # ウォレット : portefeuille (コンパクトウォレット) ; ブレスレット : bracelet ; ラウンドファスナー : portefeuille zippé ; オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
+    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー, ブレスレット, ラウンドファスナー, ウォレット, 携帯ストラップ]   # 携帯ストラップ : dragonne de téléphone ; ウォレット : portefeuille (コンパクトウォレット) ; ブレスレット : bracelet ; ラウンドファスナー : portefeuille zippé ; オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
     prix_min_jpy: 10000
     profil: sac
     achat:   { moyen: 500 }
@@ -302,7 +302,7 @@ articles:
   - nom: Gucci Dionysus toile GG
     recherches: [グッチ ディオニュソス]
     doit_contenir: [ディオニュソス, dionysus]
-    exclure: [財布, ポーチ]
+    exclure: [財布, ポーチ, コインケース]   # コインケース : porte-monnaie à chaîne
     prix_min_jpy: 15000
     profil: sac
     achat:   { moyen: 350 }
@@ -443,7 +443,7 @@ articles:
   - nom: Céline Triomphe cuir
     recherches: [セリーヌ トリオンフ レザー バッグ]
     doit_contenir: [トリオンフ, triomphe]
-    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド]   # ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
+    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル]   # 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -541,7 +541,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [サンローラン, サン ローラン, saint laurent, saintlaurent, ysl]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット]
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, フラグメントケース]   # フラグメントケース : porte-cartes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -565,7 +565,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ボッテガ, bottega]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ, トミーヒルフィガー]   # トミーヒルフィガー : wallet Tommy Hilfiger avec « ボッテガヴェネタ » en mot-clé ; ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ, トミーヒルフィガー, フラグメントケース]   # フラグメントケース : porte-cartes ; トミーヒルフィガー : wallet Tommy Hilfiger avec « ボッテガヴェネタ » en mot-clé ; ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -589,7 +589,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [クロエ, chloe, chloé]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, カードホルダー]   # カードホルダー : porte-cartes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, カードホルダー, シーバイクロエ, see by, seebychlo]   # カードホルダー : porte-cartes ; シーバイクロエ / see by : See by Chloé (ligne diffusion, pas Chloé)
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -629,7 +629,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録]   # グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード]   # ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}
