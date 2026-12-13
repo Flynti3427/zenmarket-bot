@@ -110,7 +110,7 @@ articles:
     fil: keepall          # fil « keepall » dans le salon louis-vuitton
     recherches: [ルイヴィトン キーポル]
     doit_contenir: [キーポル, keepall]
-    exclure: [ナノ, XS, ミニ, ポーチ, 財布, キーポル用, キーポル付属品, ポワニエ, ハンドルホルダー, バンドリエール用, まとめ, イヤホン, 置物, ペーパーウェイト, ヌメ革製]   # ヌメ革製 : bandoulière en cuir vendue seule ; 置物, ペーパーウェイト : presse-papier Keepall ; イヤホン : accessoire étui écouteurs ; sangle / poignée vendues seules ; バンドリエール用 : bandoulière seule ; まとめ : lots de plusieurs sacs
+    exclure: [ナノ, XS, ミニ, ポーチ, 財布, キーポル用, キーポル付属品, ポワニエ, ハンドルホルダー, バンドリエール用, まとめ, イヤホン, 置物, ペーパーウェイト, ヌメ革製, ヌメ革 ショルダーストラップ]   # ヌメ革 ショルダーストラップ : bandoulière en cuir vendue seule (« キーポル バンドリエール ») ; ヌメ革製 : bandoulière en cuir vendue seule ; 置物, ペーパーウェイト : presse-papier Keepall ; イヤホン : accessoire étui écouteurs ; sangle / poignée vendues seules ; バンドリエール用 : bandoulière seule ; まとめ : lots de plusieurs sacs
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [300, 350], moyen: [220, 250] }
@@ -140,7 +140,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース]   # 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ]   # 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -149,7 +149,7 @@ articles:
   - nom: LV Noé
     recherches: [ルイヴィトン ノエ]
     doit_contenir: [ノエ, noe, noé]
-    exclure: [ネオノエ, ノエル, ポーチ, 財布, ヒモ]   # ヒモ : cordon de serrage vendu seul
+    exclure: [ネオノエ, ノエル, ポーチ, 財布, ヒモ, まとめ]   # まとめ : lot de plusieurs sacs (« 2点まとめ売り ») ; ヒモ : cordon de serrage vendu seul
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [250, 300], moyen: [220, 250] }
@@ -470,7 +470,7 @@ articles:
   - nom: Chloé Paddington vintage
     recherches: [クロエ パディントン]
     doit_contenir: [パディントン, paddington]
-    exclure: [財布, ポーチ, コイン, " 似 "]   # コイン : porte-monnaie / porte-cartes ; « 似 » : sac « ressemblant » (copie)
+    exclure: [財布, ポーチ, コイン, " 似 ", ウォレット]   # ウォレット : wallet Paddington (« ロングウォレット ») ; コイン : porte-monnaie / porte-cartes ; « 似 » : sac « ressemblant » (copie)
     prix_min_jpy: 5000
     profil: sac
     achat:   { moyen: 150 }
@@ -493,7 +493,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース]   # ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース]   # チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}

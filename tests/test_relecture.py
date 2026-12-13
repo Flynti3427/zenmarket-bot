@@ -633,3 +633,26 @@ def test_relecture_12_12_rejette(article, titre):
 ])
 def test_relecture_12_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 13/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("LV Keepall", "M1207■LOUIS VUITTON ヌメ革 ショルダーストラップ 肩パッド付きタイプ 長さ調節可能 キーポル バンドリエール ルイ・ヴィトン"),
+    ("LV Noé", "LOUIS VUITTON ルイヴィトン モノグラム ボストンバッグ ショルダーバッグ ノエ 巾着型 バッグ 2点まとめ売り ジャンク品"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ギフトボックス 保存袋 リボン（長財布サイズ）"),
+    ("Chloé Paddington vintage", "Chloé ブラックレザー　パディントン　ロングウォレット　南京錠付き"),
+    ("Chanel wallet", "【新品・未使用】シャネル　マトラッセ スモール チェーン ウォレット バッグ"),
+])
+def test_relecture_13_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV Keepall", "ルイヴィトン キーポル50 モノグラム ボストンバッグ バンドリエール？"),
+    ("LV Noé", "LOUIS VUITTONルイヴィトン モノグラム ノエ　巾着 ショルダーバッグ"),
+    ("LV portefeuille (wallet)", "ルイヴィトン ダミエ ポルトフォイユサラ N60114 長財布 ピンク 箱付"),
+    ("Chloé Paddington vintage", "1円/極美品◎Chloe クロエ パディントン レザー ハンドバッグ トートバッグ オレンジ系 南京錠 鍵付き"),
+    ("Chanel wallet", "シャネル　CHANEL クラシックスモールフラップウォレット　三つ折り財布"),
+])
+def test_relecture_13_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
