@@ -140,7 +140,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ]   # 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース]   # ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -246,7 +246,7 @@ articles:
   - nom: Chanel Cambon vintage
     recherches: [シャネル カンボンライン]
     doit_contenir: [カンボン, cambon]
-    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー, ブレスレット, ラウンドファスナー, ウォレット, 携帯ストラップ]   # 携帯ストラップ : dragonne de téléphone ; ウォレット : portefeuille (コンパクトウォレット) ; ブレスレット : bracelet ; ラウンドファスナー : portefeuille zippé ; オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
+    exclure: [財布, ポーチ, サイフ, カードケース, card case, シガレットケース, タバコケース, キーケース, ipod, 手帳, オーガナイザー, ブレスレット, ラウンドファスナー, ウォレット, 携帯ストラップ, シューズ, バレリーナ]   # シューズ, バレリーナ : ballerines « カンボンライン » ; 携帯ストラップ : dragonne de téléphone ; ウォレット : portefeuille (コンパクトウォレット) ; ブレスレット : bracelet ; ラウンドファスナー : portefeuille zippé ; オーガナイザー : organiseur (pas un sac) ; ipod : étui iPod Cambon ; 手帳 : couverture d'agenda (手帳カバー)
     prix_min_jpy: 10000
     profil: sac
     achat:   { moyen: 500 }
@@ -293,7 +293,7 @@ articles:
   - nom: Gucci Jackie vintage
     recherches: [グッチ ジャッキー]
     doit_contenir: [ジャッキー, jackie]
-    exclure: [財布, ポーチ, ウォレット, 手帳カバー]   # ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
+    exclure: [財布, ポーチ, ウォレット, 手帳カバー, スカート, キーリング]   # スカート : jupe « ジャッキー » ; キーリング : porte-clés Jackie ; ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
     prix_min_jpy: 8000
     profil: sac
     achat:   { moyen: 400 }
@@ -443,7 +443,7 @@ articles:
   - nom: Céline Triomphe cuir
     recherches: [セリーヌ トリオンフ レザー バッグ]
     doit_contenir: [トリオンフ, triomphe]
-    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル]   # 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
+    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル, テキスタイル]   # テキスタイル : Triomphe en toile (« トリオンフ テキスタイル »), pas en cuir ; 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -493,7 +493,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース]   # チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース]   # チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -601,7 +601,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [コーチ, coach]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布ストラップ, card case, カード ケース]   # 財布ストラップ = dragonne seule ; card case / カード ケース : porte-cartes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布ストラップ, card case, カード ケース, pieces]   # pieces : lot « Wallets Accessories 118 pieces set » ; 財布ストラップ = dragonne seule ; card case / カード ケース : porte-cartes
     prix_min_jpy: 1000
     profil: petit
     achat: {}

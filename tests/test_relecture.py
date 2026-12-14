@@ -656,3 +656,30 @@ def test_relecture_13_12_rejette(article, titre):
 ])
 def test_relecture_13_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 14/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "CHANEL カンボンライン　バレエシューズ　バレリーナ　21.5cm"),
+    ("Gucci Jackie vintage", "未使用　GUCCIグッチ シルク　ジャッキー　ベルベット ロングスカート ベルト"),
+    ("Gucci Jackie vintage", "美品 グッチ GUCCI キーリング ジャッキー 15-261001115"),
+    ("Céline Triomphe cuir", "セリーヌ CELINE スモール カバ タイス トリオンフ テキスタイル セリーヌオールオーバー 2WAY トートバッグ ショルダーバッグ ハンドバッグ ホワイト×ブラウン タン"),
+    ("Chanel wallet", "chanelシャネル ウォレット オン チェーン"),
+    ("LV portefeuille (wallet)", "ルイヴィトン コインケース ジッピー コインパース ダミエ グラフィット 財布"),
+    ("Coach wallet", "COACH Wallets Accessories 118 pieces set"),
+])
+def test_relecture_14_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "【ジャンク】CHANEL カンボンライン ミディアム トートバッグ 黒 ピンク"),
+    ("Gucci Jackie vintage", "GUCCI グッチ ジャッキー GGキャンバス ワンショルダーバッグ ベージュ"),
+    ("Céline Triomphe cuir", "CELINE セリーヌ トリオンフ ショルダーバッグ"),
+    ("Chanel wallet", "CHANEL シャネル キャビアスキン ココマーク 三つ折り財布 黒 箱付 ブラック"),
+    ("LV portefeuille (wallet)", "【リペア用】ルイヴィトン アンプラント 長財布 コインケース付き 白"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON タイガ 二つ折り財布 お札入れ(コインケースなし)"),
+    ("Coach wallet", "Coach Teal Signature Bifold Wallet Y2K"),
+])
+def test_relecture_14_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
