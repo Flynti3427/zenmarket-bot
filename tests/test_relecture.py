@@ -683,3 +683,33 @@ def test_relecture_14_12_rejette(article, titre):
 ])
 def test_relecture_14_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 15/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Gucci wallet", "GUCCI 長財布 ベージュ　本物ではありません。"),
+    ("Sac Céline (autre modèle)", "セリーヌ ホースビット ロング ウォレット ミニ クラッチ バッグ　ブラウン"),
+    ("Saint Laurent wallet", "長財布 ショルダーバッグ変換 インナー＆ストラップ ゴールド金具 YSL対応"),
+    ("Saint Laurent wallet", "SAINT LAURENT 二つ折り名刺入れ・財布 ブラック"),
+    ("Dior wallet", "ディオール　ギフトボックス　布袋　財布"),
+    ("Prada wallet", "プラダ フラグメントケース コイン カード 財布 サフィアーノ レザー ロゴ 黒"),
+    ("Coach wallet", "COACH コーチ　スマホケースショルダーバッグ財布　ブラック　ペンギン柄　黒色"),
+    ("Chanel wallet", "CHANEL マグセーフ カードウォレット ブルー COLOR"),
+])
+def test_relecture_15_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Gucci wallet", "GUCCI 長財布　　　K.69"),
+    ("Sac Céline (autre modèle)", "セリーヌ セカンドバッグ クラッチバッグ オールレザー ブラック"),
+    ("Saint Laurent wallet", "サンローラン 377828 BOW08 チェーンウォレット"),
+    ("Dior wallet", "Dior/ディオール 三つ折り財布 カナージュ グリーン 箱、保存袋 ES Bランク"),
+    ("Prada wallet", "PRADA プラダ バイカラー 二つ折り財布 パスケース付き ブラック×ピンク"),
+    ("Prada wallet", "RFID搭載/極美品✨️プラダ 二つ折り財布 フラグメントケース 三角ロゴ 白"),
+    ("Saint Laurent wallet", "新品 サンローラン SAINT LAURENT モノグラム スモール エンベロープウォレット 名刺入れ ブラック 414404 BOW01 1000"),
+    ("Coach wallet", "【美品】COACH コーチ ショルダーウォレット クロスボディ シグネチャー"),
+    ("Chanel wallet", "シャネル キャビア クチート カードウォレット/財布 正規品 S級 (保証書O)"),
+])
+def test_relecture_15_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
