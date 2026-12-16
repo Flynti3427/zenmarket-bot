@@ -713,3 +713,31 @@ def test_relecture_15_12_rejette(article, titre):
 ])
 def test_relecture_15_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 16/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "Q377 CHANEL シャネル カンボンライン マトラッセ ココマーク がま口"),
+    ("LV Speedy", "ルイヴィトン スピーディ・バンドリエール20ショルダーストラップ"),
+    ("Sac Céline (autre modèle)", "CELINE レザー スマホショルダーケース ブラウン"),
+    ("Céline Triomphe cuir", "【中古】セリーヌ ブギーバッグ ハンドバッグ トリオンフロゴプレート レザー ブラウン シルバー金具 Aランク ce3637cc"),
+    ("Saint Laurent wallet", "サンローランパリ SAINT LAURENT PARIS パスケース 863679AAELP1000 レザー 財布 レディース 新品"),
+    ("Gucci wallet", "グッチ GUCCI ショルダーバッグ GGエンブレム スーパーミニ 818705AAEEM1000 レザー 財布 レディース 新品"),
+    ("Gucci wallet", "正規品/S級状態 GUCCI グッチ GGロゴ オフィディア チェーンショルダーバッグ ベージュ レディース バッグ 財布"),
+])
+def test_relecture_16_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chanel Cambon vintage", "【1円スタート】CHANEL シャネル カンボンライン ボーリングバッグ A25171 ブラック"),
+    ("LV Speedy", "ルイヴィトン モノグラム スピーディ バンドリエール 25 ショルダーストラップ付き"),
+    ("Sac Céline (autre modèle)", "セリーヌ ショルダーバッグ レザー ブラック 黒 ゴールド金具 ヴィンテージ"),
+    ("Céline Triomphe cuir", "CELINE セリーヌ ハンドバッグ トリオンフ ブラック レザー ゴールド金具"),
+    ("Saint Laurent wallet", "サンローランパリ SAINT LAURENT PARIS 札入れ タイニー カサンドラ クレジットカードウォレット 847958AAELP1000 レザー 財布 ユニセックス 新品"),
+    ("Gucci wallet", "GUCCI グッチ 長財布 チェーンウォレット 621892 レザー"),
+    ("Gucci wallet", "GUCCI グッチ マイクログッチシマ ショルダーウォレット ブラック"),
+    ("Gucci wallet", "グッチ ディオニュソスチェーンウォレット 美品 GUCCI ショルダーバッグ ブラック401231"),
+])
+def test_relecture_16_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
