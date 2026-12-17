@@ -741,3 +741,27 @@ def test_relecture_16_12_rejette(article, titre):
 ])
 def test_relecture_16_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 17/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("LV portefeuille (wallet)", "LOUIS VUITTON/ルイヴィトン/モノグラム/ポルトモネ・プラ/RA0944/M61930/コインケース/小銭入れ/財布/小物入れ/メンズ/レディース/P044"),
+    ("Fendi Mama Baguette vintage", "極美品 FENDI フェンディ ピーカブー XS スタービジュー 2way バッグ ハンドバッグ　トートバッグ　ターンロック　マンマバケット"),
+    ("Dior wallet", "ディオール オブリーク マグセーフ カードウォレット"),
+    ("Prada wallet", "【追加】ジャンク　コーチ　PRADA　BOTTEGA VENETA　バッグ　財布"),
+    ("Lot portefeuilles marques", "(まとめ売り)キャラクター財布 まとめ8,000ウォン"),
+])
+def test_relecture_17_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV portefeuille (wallet)", "w12019 ヴィトン モノグラム ポルトモネ ジップ M61727 長財布 ラウンドファスナー LOUIS VUITTON"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON エピ 三つ折り財布 ポルトモネ・ビエ・カルトクレディ"),
+    ("Fendi Mama Baguette vintage", "春名 10月 NO.315 FENDI フェンディ ショルダーバッグ マンマバケット ブラック 汚れあり シルバー金具 保存袋付き 230826566089"),
+    ("Dior wallet", "ディオール オブリーク ブラック カードウォレット"),
+    ("Prada wallet", "【訳あり】PRADA プラダ 長財布 サフィアーノ レザー 三角ロゴ プレート黒"),
+    ("Lot portefeuilles marques", "人気ブランド 長財布 12点 まとめ売り コーチ ポールスミス マイケルコース他"),
+])
+def test_relecture_17_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

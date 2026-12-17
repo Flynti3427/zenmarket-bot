@@ -141,7 +141,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース]   # ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ]   # ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -397,7 +397,7 @@ articles:
   - nom: Fendi Mama Baguette vintage
     recherches: [フェンディ マンマバケット, フェンディ ママバケット]
     doit_contenir: [マンマ, ママ, mamma, mama]
-    exclure: [ポーチ, 財布, レザーベルト, バケット風]   # レザーベルト : ceinture ; バケット風 : sac « style » Mama Baguette
+    exclure: [ポーチ, 財布, レザーベルト, バケット風, ピーカブー]   # ピーカブー : sac Peekaboo (autre modèle, « マンマバケット » en mot-clé) ; レザーベルト : ceinture ; バケット風 : sac « style » Mama Baguette
     prix_min_jpy: 5000
     profil: sac
     achat:   { moyen: 200 }
@@ -506,7 +506,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ディオール, dior]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋]   # ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ]   # マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -530,7 +530,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [プラダ, prada]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース]   # プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ]   # ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -630,7 +630,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード]   # ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布]   # キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}
