@@ -780,3 +780,47 @@ def test_relecture_18_12_rejette(article, titre):
 ])
 def test_relecture_18_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 19/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("LV Keepall", "美品 ルイヴィトン キーポル 用 モノグラム レザー 斜め掛け ショルダーストラップ ヌメ革 BIW FF10-2【中古】"),
+    ("Sac Céline (autre modèle)", "CELINE PARIS 巾着袋 ランドリーバッグ"),
+    ("Lot portefeuilles LV", "ルイヴィトン モノグラム カードウォレット フルセット"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン 布袋 長財布 小物用 純正"),
+    ("Chanel wallet", "Chanel card case wallet"),
+    ("Chanel wallet", "CHANEL シャネル マトラッセ チェーンミニウォレット 黒 ゴールド金具"),
+    ("Dior wallet", "Dior ディオール トラベルケース パーソナルクラッチバッグ リモワコラボ ウォレット 2DRCA295YWT アルミニウム ブルー"),
+    ("Gucci wallet", "GUCCI M.C.CASE (463) WALLETS A002F2FAGX4"),
+    ("Gucci wallet", "GUCCI INT 917 PASSPORT CASE WALLETS 876432FAF9W"),
+    ("Gucci wallet", "■美品■グッチ■ロゴ 刻印 財布 マネークリップ シルバー ブランド おしゃれ 紳士 メンズ RCM FD31-4"),
+    ("Prada wallet", "PRADA BUSTA CON LAMPO WALLETS 1MB0822DX8"),
+    ("Fendi wallet", "FENDI Chain Pouch WALLETS 8M0600B14M"),
+    ("Coach wallet", "coach エッセンシャル カード ホルダー ウォレット"),
+    ("Saint Laurent wallet", "SAINT LAURENT PORTA CARTE WALLETS 4532760SX0E"),
+    ("Saint Laurent wallet", "SAINT LAURENT PORTATESSERE WALLETS 609362BTY0N"),
+    ("Bottega Veneta wallet", "BOTTEGA VENETA PORTA CARTE PELLE WALLETS 796324VCPP3"),
+])
+def test_relecture_19_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV Keepall", "LOUIS VUITTON ルイヴィトン モノグラム キーポル 60 ボストンバッグ M41422/SD 中古 KH WST4"),
+    ("Sac Céline (autre modèle)", "CELINE トートバックホリゾンタ ルカバー　バイカラー本革　値下げ交渉可"),
+    ("Lot portefeuilles LV", "LOUIS VUITTON モノグラム ジャンク　財布 まとめ売り　ルイヴィトン"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン CA1006 ポルトフォイユ サラ ダミエ エベヌ 長財布 キャンバス ブラウン レザー 箱/袋付き 【中古品】"),
+    ("Chanel wallet", "CHANEL ボーイシャネル カードウォレット ブラック"),
+    ("Chanel wallet", "CHANEL シャネル マトラッセ キャビアスキン 三つ折り財布 コンパクトウォレット ブラック 黒 ゴールド金具 ココマーク"),
+    ("Dior wallet", "Dior オブリーク カードウォレット出品（ほぼ新品）"),
+    ("Gucci wallet", "GUCCI マネークリップ 二つ折り財布 ブラック"),
+    ("Gucci wallet", "GUCCI GG CORE WALLETS 876432FAF8A"),
+    ("Gucci wallet", "GUCCI グッチ 二つ折り財布 札入れ パスケース"),
+    ("Prada wallet", "PRADA PORTAFOGLIO WALLETS 2MM004QHH"),
+    ("Fendi wallet", "FENDI ZIP AROUND VIT.GRACE/FF WALLETS 7M0210B139"),
+    ("Coach wallet", "極美品✨️ コーチ エッセンシャル ミディアム ウォレット　イエロー"),
+    ("Saint Laurent wallet", "SAINT LAURENT PORTAFOGLIO WALLETS 534290BTY0N"),
+    ("Bottega Veneta wallet", "BOTTEGA VENETA PORTAFOGLIO WALLETS 676593VCPQ4"),
+])
+def test_relecture_19_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
