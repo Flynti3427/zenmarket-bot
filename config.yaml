@@ -106,6 +106,7 @@ exclusions_globales:
   - ウォレット用  # boîte / accessoire « pour portefeuille » vendu seul (ロングウォレット用箱)
   - porta carte  # porte-cartes en italien (« PORTA CARTE … WALLETS »)
   - portatessere  # porte-cartes en italien (« PORTATESSERE WALLETS »)
+  - 購入不可    # « 確認用・購入不可 » : page photo pour un acheteur, pas à vendre
 
 articles:
   # =========== TABLEAU 1 : prix selon l'état (5/10 et 8/10) ===========
@@ -131,7 +132,7 @@ articles:
   - nom: LV Speedy
     recherches: [ルイヴィトン スピーディ]
     doit_contenir: [スピーディ, speedy]
-    exclure: [ナノ, ミニ, 財布, ポーチ, まとめ, ポルトクレ, 時計, ブレスレット, ヌメ革 ショルダーストラップ, バンドリエール20ショルダーストラップ]   # バンドリエール20ショルダーストラップ : bandoulière de Speedy 20 vendue seule ; ヌメ革 ショルダーストラップ : bandoulière vendue seule ; まとめ : lots de plusieurs sacs ; ポルトクレ : porte-clés ; 時計 : montre ; ブレスレット : bracelet
+    exclure: [ナノ, ミニ, 財布, ポーチ, まとめ, ポルトクレ, 時計, ブレスレット, ヌメ革 ショルダーストラップ, バンドリエール20ショルダーストラップ, ポワニエ]   # ポワニエ : poignée / porte-nom vendu seul ; バンドリエール20ショルダーストラップ : bandoulière de Speedy 20 vendue seule ; ヌメ革 ショルダーストラップ : bandoulière vendue seule ; まとめ : lots de plusieurs sacs ; ポルトクレ : porte-clés ; 時計 : montre ; ブレスレット : bracelet
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [400, 450], moyen: [200, 220] }
@@ -352,7 +353,7 @@ articles:
     doit_contenir: [サドル, saddle]
     doit_contenir_aussi:
       - [ディオール, dior, オブリーク, oblique, トロッター]   # « Saddle bag » sans marque
-    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ]   # コインケース / 小銭入れ : porte-monnaie Saddle
+    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ, ジャケット]   # ジャケット : veste « サドルバックポケット » ; コインケース / 小銭入れ : porte-monnaie Saddle
     prix_min_jpy: 20000
     profil: sac
     achat:   { moyen: 500 }
@@ -372,7 +373,7 @@ articles:
     doit_contenir: [ブックトート, book tote]
     doit_contenir_aussi:
       - [ディオール, dior]   # la marque doit figurer (sinon tote « style » brodé)
-    exclure: [ポーチ, 財布]
+    exclure: [ポーチ, 財布, フォンバッグ]   # フォンバッグ : pochette téléphone « ブックトート ミニ フォンバッグ »
     prix_min_jpy: 20000
     profil: sac
     achat:   { moyen: 450 }
@@ -446,7 +447,7 @@ articles:
   - nom: Céline Triomphe cuir
     recherches: [セリーヌ トリオンフ レザー バッグ]
     doit_contenir: [トリオンフ, triomphe]
-    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル, テキスタイル, ブギーバッグ]   # ブギーバッグ : sac Boogie (autre modèle) avec plaque Triomphe ; テキスタイル : Triomphe en toile (« トリオンフ テキスタイル »), pas en cuir ; 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
+    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル, テキスタイル, ブギーバッグ, リップケース]   # リップケース : étui à rouge à lèvres à chaîne ; ブギーバッグ : sac Boogie (autre modèle) avec plaque Triomphe ; テキスタイル : Triomphe en toile (« トリオンフ テキスタイル »), pas en cuir ; 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -532,7 +533,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [プラダ, prada]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ, busta]   # busta : pochette zippée « BUSTA CON LAMPO » ; ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ, busta, idホルダー]   # idホルダー : étui pass / porte-badge « パスケース カード IDホルダー » ; busta : pochette zippée « BUSTA CON LAMPO » ; ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -556,7 +557,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [フェンディ, fendi]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, pouch]   # pouch : pochette « Chain Pouch »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, pouch, 好きにも]   # 好きにも : « FENDI好きにも » = article d'une autre marque (Coach) ; pouch : pochette « Chain Pouch »
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -580,7 +581,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [セリーヌ, celine, céline, トリオンフ]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ, フラグメントケース]   # フラグメントケース : porte-cartes ; 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ, フラグメントケース, pouch]   # pouch : pochette « SMALL POUCH WITH STRAP » ; フラグメントケース : porte-cartes ; 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
     prix_min_jpy: 1000
     profil: petit
     achat: {}

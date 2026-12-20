@@ -824,3 +824,32 @@ def test_relecture_19_12_rejette(article, titre):
 ])
 def test_relecture_19_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 20/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Céline wallet", "CELINE SMALL POUCH WITH STRAP WALLETS 10J503D34"),
+    ("Fendi wallet", "COACH フクロウ モチーフ 二つ折り財布 名刺入れ　FENDI好きにも新品"),
+    ("Prada wallet", "プラダ サフィアーノ パスケース カード IDホルダー 財布 ロゴ 黒色"),
+    ("Dior wallet", "【確認用・購入不可】Dior カナージュ 二つ折り財布の傷の画像"),
+    ("Dior Saddle vintage Oblique", "DIOR MEN　ディオールオム　Wライダースジャケット　933L420A0385　サドルバックポケット　アーカイブ　コレクションライン　本物　完売"),
+    ("LV Speedy", "ルイヴィトン Louis Vuitton エピ ポワニエ ネームタグ ハンドル ストラップ ベルト スピーディ キーポル フランス"),
+    ("Céline Triomphe cuir", "美品 セリーヌ トリオンフ リップケース チェーン付きマイクロバッグ"),
+    ("Dior Book Tote", "美品 Christian Dior クリスチャン・ディオール ブックトート ミニ フォンバッグ S5555CRIW M928"),
+])
+def test_relecture_20_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Prada wallet", "レア美品✨️プラダ◇パスケース付きフラップ長財布　シボ革ネイビーゴールド金具"),
+    ("Fendi wallet", "FENDI フェンディ ピーカブー 三つ折り ミニウォレット ターコイズブルー"),
+    ("Céline wallet", "CELINE セリーヌ ミディアムストラップウォレット バイカラー グレー系"),
+    ("Dior wallet", "Dior カロ カナージュ 三つ折り財布 ピンクベージュ"),
+    ("Dior Saddle vintage Oblique", "Dior サドルバッグ ショルダーバッグ"),
+    ("LV Speedy", "LOUIS VUITTON モノグラム スピーディ30 ハンドバッグ　ボストン"),
+    ("Céline Triomphe cuir", "美品● セリーヌ ショルダーバッグ トリオンフ ロゴ ブラウン レザー"),
+    ("Dior Book Tote", "ディオール　ブックトートバッグ　DIOR"),
+])
+def test_relecture_20_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
