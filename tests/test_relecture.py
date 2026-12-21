@@ -853,3 +853,31 @@ def test_relecture_20_12_rejette(article, titre):
 ])
 def test_relecture_20_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 21/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("LV Neverfull", "LOUIS VUITTON(ルイヴィトン)ボネ ネヴァーフル ビーニー ニット帽 グレー カシミア M92566"),
+    ("LV Speedy", "ルイ・ヴィトン LOUIS VUITTON その他小物 レディース スピーディ ラウンド付属 ショルダーストラップ カーキ×イエロー"),
+    ("Bottega Veneta Cassette", "BOTTEGA VENETA カセット ラウドファスナー"),
+    ("Chanel wallet", "CHANEL クラシック キャビア ミニ チェーン カードウォレット クロスバッグ 31番台"),
+    ("Gucci wallet", "PAOLO GUCCI パオログッチ 二つ折り財布 ヴィンテージ アンティーク"),
+    ("Gucci wallet", "WALLET 2 SET GUCCI BLACK"),
+    ("Coach wallet", "良品✨コーチ コーナー ダブルジップリストレットクラッチバッグ 財布 オレンジ系"),
+    ("Lot portefeuilles marques", "ズートピア コインバンク ジュディ+ニック+ミニ財布 まとめ売り"),
+])
+def test_relecture_21_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV Neverfull", "LOUIS VUITTON モノグラム ネヴァーフルMM"),
+    ("LV Speedy", "D1068 LOUIS VUITTON ルイヴィトン モノグラム スピーディ 35 M41524 ハンドバッグ ショルダー シリアル MB8911"),
+    ("Bottega Veneta Cassette", "BOTTEGA VENETA カセット ショルダーバッグ"),
+    ("Chanel wallet", "CHANEL フラップ 二つ折り長財布 マトラッセ ラム ターンロック ゴールドカラー金具 店舗受取可"),
+    ("Gucci wallet", "オールドグッチ 二つ折り財布 マイクロGG インターロッキングクリップ金具"),
+    ("Coach wallet", "COACHコーチミディアム コーナー ジップ ウォレット・シグネチャーキャンバス"),
+    ("Lot portefeuilles marques", "COACH コーチ 財布 3点 セット 長財布 二つ折り 花柄 レザー"),
+])
+def test_relecture_21_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

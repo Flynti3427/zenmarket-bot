@@ -123,7 +123,7 @@ articles:
   - nom: LV Neverfull
     recherches: [ルイヴィトン ネヴァーフル, ルイヴィトン ネバーフル]
     doit_contenir: [ネヴァーフル, ネバーフル, neverfull]
-    exclure: [ポーチのみ, 財布, ポーチ, オーガナイザー, ショール, バンドー, pouch, まとめ]   # まとめ : lot de plusieurs sacs ; オーガナイザー : insert / organiseur vendu seul ; ショール : châle « My Neverfull » ; バンドー : bandeau « My Neverfull » ; pouch : pochette Neverfull seule
+    exclure: [ポーチのみ, 財布, ポーチ, オーガナイザー, ショール, バンドー, pouch, まとめ, ニット帽]   # ニット帽 : bonnet « ボネ ネヴァーフル » ; まとめ : lot de plusieurs sacs ; オーガナイザー : insert / organiseur vendu seul ; ショール : châle « My Neverfull » ; バンドー : bandeau « My Neverfull » ; pouch : pochette Neverfull seule
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [400, 450], moyen: [280, 320] }
@@ -132,7 +132,7 @@ articles:
   - nom: LV Speedy
     recherches: [ルイヴィトン スピーディ]
     doit_contenir: [スピーディ, speedy]
-    exclure: [ナノ, ミニ, 財布, ポーチ, まとめ, ポルトクレ, 時計, ブレスレット, ヌメ革 ショルダーストラップ, バンドリエール20ショルダーストラップ, ポワニエ]   # ポワニエ : poignée / porte-nom vendu seul ; バンドリエール20ショルダーストラップ : bandoulière de Speedy 20 vendue seule ; ヌメ革 ショルダーストラップ : bandoulière vendue seule ; まとめ : lots de plusieurs sacs ; ポルトクレ : porte-clés ; 時計 : montre ; ブレスレット : bracelet
+    exclure: [ナノ, ミニ, 財布, ポーチ, まとめ, ポルトクレ, 時計, ブレスレット, ヌメ革 ショルダーストラップ, バンドリエール20ショルダーストラップ, ポワニエ, その他小物]   # その他小物 : bandoulière de Speedy vendue seule (catégorie « その他小物 ») ; ポワニエ : poignée / porte-nom vendu seul ; バンドリエール20ショルダーストラップ : bandoulière de Speedy 20 vendue seule ; ヌメ革 ショルダーストラップ : bandoulière vendue seule ; まとめ : lots de plusieurs sacs ; ポルトクレ : porte-clés ; 時計 : montre ; ブレスレット : bracelet
     prix_min_jpy: 10000
     profil: sac
     achat:   { tres_bon: [400, 450], moyen: [200, 220] }
@@ -418,7 +418,7 @@ articles:
   - nom: Bottega Veneta Cassette
     recherches: [ボッテガヴェネタ カセット]
     doit_contenir: [カセット, cassette]
-    exclure: [財布, ポーチ, ウォレット, ジップアラウンド, カードケース, コインケース, フラグメントケース, 小銭入れ, パスケース, 二つ折り, 三つ折り, ラウンドファスナー, コインパース, ベルト, 二つ折, お札入れ, カセットテープ]   # お札入れ : porte-billets ; カセットテープ : cassettes audio ; 二つ折 : wallet « 二つ折 » sans り ; コインパース, ベルト : porte-monnaie, ceinture ; 三つ折り : wallet Cassette
+    exclure: [財布, ポーチ, ウォレット, ジップアラウンド, カードケース, コインケース, フラグメントケース, 小銭入れ, パスケース, 二つ折り, 三つ折り, ラウンドファスナー, コインパース, ベルト, 二つ折, お札入れ, カセットテープ, ラウドファスナー]   # ラウドファスナー : wallet zippé, faute de frappe de ラウンドファスナー ; お札入れ : porte-billets ; カセットテープ : cassettes audio ; 二つ折 : wallet « 二つ折 » sans り ; コインパース, ベルト : porte-monnaie, ceinture ; 三つ折り : wallet Cassette
     prix_min_jpy: 15000
     profil: sac
     achat:   { moyen: 350 }
@@ -497,7 +497,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース, マグセーフ, チェーンミニウォレット, card case]   # チェーンミニウォレット : mini wallet à chaîne (salon WOC) ; card case : porte-cartes ; マグセーフ : porte-cartes MagSafe pour téléphone ; チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース, マグセーフ, チェーンミニウォレット, card case, クロスバッグ]   # クロスバッグ : mini sac à chaîne « チェーン カードウォレット クロスバッグ » ; チェーンミニウォレット : mini wallet à chaîne (salon WOC) ; card case : porte-cartes ; マグセーフ : porte-cartes MagSafe pour téléphone ; チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -521,7 +521,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [グッチ, gucci, マーモント]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー]   # passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set]   # wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -605,7 +605,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [コーチ, coach]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布ストラップ, card case, カード ケース, pieces, スマホケース, カード ホルダー]   # カード ホルダー : porte-cartes ; スマホケース : étui de téléphone à bandoulière ; pieces : lot « Wallets Accessories 118 pieces set » ; 財布ストラップ = dragonne seule ; card case / カード ケース : porte-cartes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布ストラップ, card case, カード ケース, pieces, スマホケース, カード ホルダー, リストレットクラッチ]   # リストレットクラッチ : pochette à dragonne ; カード ホルダー : porte-cartes ; スマホケース : étui de téléphone à bandoulière ; pieces : lot « Wallets Accessories 118 pieces set » ; 財布ストラップ = dragonne seule ; card case / カード ケース : porte-cartes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -633,7 +633,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布]   # キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア]   # ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}
