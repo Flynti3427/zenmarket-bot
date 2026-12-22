@@ -881,3 +881,33 @@ def test_relecture_21_12_rejette(article, titre):
 ])
 def test_relecture_21_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 22/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Céline wallet", "【ayumi様専用】セリーヌ 三つ折り財布 三折財布"),
+    ("Fendi wallet", "Hulagirl様専用　FENDI ズッカ柄 長財布 ロングウォレット"),
+    ("Dior wallet", "☆あさり☆様専用Christian Dior 長財布 ブラック レザー"),
+    ("Gucci wallet", "GUCCI 二つ折り財布　オフィディア ぱぐぱぐ様専用"),
+    ("Chloé Paddington vintage", "Chloe クロエ ペンダントトップ  カデナ/南京錠/メタル パディントン   シルバーカラー レディース / 240001232061"),
+    ("Céline Triomphe cuir", "セリーヌ CELINE ハンドバッグ トリオンフ 2WAY デニム ブルー ブラウン レディース 【中古】"),
+    ("Céline Triomphe cuir", "CELINE トリオンフ スマホショルダーバッグ"),
+    ("Gucci wallet", "GUCCI チェーンウォレット ＆ FURLA 2wayバッグ"),
+    ("Gucci wallet", "グッチ 財布 ビジネストート 名刺入れ カードウォレット"),
+    ("Gucci wallet", "正規品 グッチ 財布＋ショルダーバッグ"),
+    ("Dior wallet", "極美品 ディオール フラグメントケース オブリーク 財布 小銭 コイン カード"),
+])
+def test_relecture_22_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Céline wallet", "CELINE トリオンフ 三つ折り財布 ライトグリーン"),
+    ("Chloé Paddington vintage", "Chloe クロエ パディントン ショルダーバッグ レザー ブラウン"),
+    ("Céline Triomphe cuir", "CELINE セリーヌ トリオンフ ショルダーバッグ"),
+    ("Gucci wallet", "極美品 グッチ ジャンボGG 長財布 コイン 小銭入れ カード 名刺 ブラック"),
+    ("Gucci wallet", "GUCCI 二つ折り財布デニム　ショッピングバッグ付"),
+    ("Dior wallet", "Dior ディオール　カナージュ　ロータスウォレット　三つ折り財布　保存袋付き"),
+])
+def test_relecture_22_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
