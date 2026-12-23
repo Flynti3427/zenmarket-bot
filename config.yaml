@@ -108,6 +108,7 @@ exclusions_globales:
   - portatessere  # porte-cartes en italien (« PORTATESSERE WALLETS »)
   - 購入不可    # « 確認用・購入不可 » : page photo pour un acheteur, pas à vendre
   - 様専用      # « 〇〇様専用 » : annonce réservée à un acheteur précis, pas achetable
+  - 様 専用     # même chose avec une espace (« ♡KYK♡様 専用 COACH … »)
 
 articles:
   # =========== TABLEAU 1 : prix selon l'état (5/10 et 8/10) ===========
@@ -145,7 +146,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ, 布袋 長財布]   # 布袋 長財布 : dustbag en tissu pour long wallet vendu seul ; ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ, 布袋 長財布, スマホケース]   # スマホケース : lot « 二つ折り財布 トートバッグ スマホケース 3点 » de plusieurs marques ; 布袋 長財布 : dustbag en tissu pour long wallet vendu seul ; ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -192,7 +193,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ]   # ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋]   # 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -522,7 +523,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [グッチ, gucci, マーモント]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set, furla, 名刺入れ, 財布+ショルダーバッグ]   # furla : lot avec un sac Furla ; 名刺入れ : porte-cartes de visite ; 財布+ショルダーバッグ : lot wallet + sac ; wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set, furla, 名刺入れ, 財布+ショルダーバッグ, 財布 2点]   # 財布 2点 : lot « グッチ ブルガリ 長財布 二つ折り財布 2点 » ; furla : lot avec un sac Furla ; 名刺入れ : porte-cartes de visite ; 財布+ショルダーバッグ : lot wallet + sac ; wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -606,7 +607,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [コーチ, coach]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布ストラップ, card case, カード ケース, pieces, スマホケース, カード ホルダー, リストレットクラッチ]   # リストレットクラッチ : pochette à dragonne ; カード ホルダー : porte-cartes ; スマホケース : étui de téléphone à bandoulière ; pieces : lot « Wallets Accessories 118 pieces set » ; 財布ストラップ = dragonne seule ; card case / カード ケース : porte-cartes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布ストラップ, card case, カード ケース, pieces, スマホケース, カード ホルダー, リストレットクラッチ, idケース]   # idケース : porte-monnaie / porte-badge « コイン パス IDケース » ; リストレットクラッチ : pochette à dragonne ; カード ホルダー : porte-cartes ; スマホケース : étui de téléphone à bandoulière ; pieces : lot « Wallets Accessories 118 pieces set » ; 財布ストラップ = dragonne seule ; card case / カード ケース : porte-cartes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -634,7 +635,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア]   # ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア, ハリーポッター, フルセット]   # ハリーポッター : goodies Harry Potter ; フルセット : un seul article « avec tous ses accessoires », pas un lot ; ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}

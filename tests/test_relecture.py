@@ -911,3 +911,29 @@ def test_relecture_22_12_rejette(article, titre):
 ])
 def test_relecture_22_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 23/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Coach wallet", "♡KYK♡様 専用 COACH　二つ折り　財布　ネイビー"),
+    ("Lot portefeuilles marques", "Harry Potter(ハリーポッター) スリザリン カードホルダー 財布 新型/旧型 2 犬 まとめ売り 出品"),
+    ("Lot portefeuilles marques", "ルイヴィトン モノグラム カードウォレット フルセット"),
+    ("LV portefeuille (wallet)", "カルティエ サルヴァトーレフェラガモ ルイ・ヴィトン 二つ折り財布 トートバッグ スマホケース 3点 レディース 中古"),
+    ("Gucci wallet", " グッチ ブルガリ 長財布 二つ折り財布 2点 メンズ 訳あり"),
+    ("Coach wallet", "新品　コーチ COACH 定価23,100円 財布 コイン パス IDケース"),
+    ("Sac Céline (autre modèle)", "CELINE セリーヌ 保存袋 巾着袋 ナップサック 布袋 ブラック 黒 ロゴ"),
+])
+def test_relecture_23_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Coach wallet", "COACH コーチ 長財布 レオパード ヒョウ柄 ラウンドファスナー ストラップ"),
+    ("Lot portefeuilles marques", "まとめ売り 30点 Dior ディオール 財布 長財布 キーケース"),
+    ("LV portefeuille (wallet)", "ルイ・ヴィトン モノグラム ポルトフォイユ サラ 長財布【ジャンク品】"),
+    ("Gucci wallet", "GUCCI グッチ コインウォレット 二つ折り財布 本革 レザー ブラック 黒 未使用 箱・保存袋付 メンズ レディース"),
+    ("Sac Céline (autre modèle)", "CELINE ブラック トートバッグ　セリーヌ　エナメル"),
+    ("Sac Céline (autre modèle)", "CELINE セリーヌ ナップサック 巾着 バッグ　Celine"),
+])
+def test_relecture_23_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
