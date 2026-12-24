@@ -937,3 +937,25 @@ def test_relecture_23_12_rejette(article, titre):
 ])
 def test_relecture_23_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 24/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Lot portefeuilles marques", "LACOSTE iPhone 18 Pro Max ケース MagSafe対応 ハードケース カードウォレット セット アイコニック プチピケ PUレザー ボルドー"),
+    ("Lot portefeuilles marques", "財布 小銭入れ まとめ売り 16点 現状品 素材MIX 鬼滅 Dakota"),
+    ("Gucci wallet", "オールドグッチ金属タグ　バッグ　財布　ファスナー"),
+    ("Gucci wallet", "(即時発送/新品) グッチ MagSafe マグセーフ カードウォレット"),
+    ("Dior wallet", "ロエベ 長財布　LOEWE ✴︎エルメスDIORフェンディ"),
+])
+def test_relecture_24_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Lot portefeuilles marques", "miu miu kate spade BURBERRY 財布 まとめ売り"),
+    ("Gucci wallet", "グッチ 1955 ホースビット カードウォレット"),
+    ("Gucci wallet", "GUCCI GGスプリーム コンパクトウォレット ミニ財布"),
+    ("Dior wallet", "Dior オブリーク ジャカード 二つ折り財布"),
+])
+def test_relecture_24_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

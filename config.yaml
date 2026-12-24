@@ -511,7 +511,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ディオール, dior]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ, リモワ, ディオール フラグメントケース]   # ディオール フラグメントケース : porte-cartes « フラグメントケース » ; リモワ : étui aluminium Dior × Rimowa « パーソナルクラッチ », pas un portefeuille ; マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ, リモワ, ディオール フラグメントケース, ロエベ]   # ロエベ : wallet Loewe avec « DIOR » en mot-clé ; ディオール フラグメントケース : porte-cartes « フラグメントケース » ; リモワ : étui aluminium Dior × Rimowa « パーソナルクラッチ », pas un portefeuille ; マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -523,7 +523,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [グッチ, gucci, マーモント]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set, furla, 名刺入れ, 財布+ショルダーバッグ, 財布 2点]   # 財布 2点 : lot « グッチ ブルガリ 長財布 二つ折り財布 2点 » ; furla : lot avec un sac Furla ; 名刺入れ : porte-cartes de visite ; 財布+ショルダーバッグ : lot wallet + sac ; wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set, furla, 名刺入れ, 財布+ショルダーバッグ, 財布 2点, 金属タグ, マグセーフ]   # 金属タグ : tirette métal seule ; マグセーフ : porte-cartes MagSafe pour téléphone ; 財布 2点 : lot « グッチ ブルガリ 長財布 二つ折り財布 2点 » ; furla : lot avec un sac Furla ; 名刺入れ : porte-cartes de visite ; 財布+ショルダーバッグ : lot wallet + sac ; wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -635,7 +635,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア, ハリーポッター, フルセット]   # ハリーポッター : goodies Harry Potter ; フルセット : un seul article « avec tous ses accessoires », pas un lot ; ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア, ハリーポッター, フルセット, iphone, 鬼滅]   # iphone : coque de téléphone avec porte-cartes ; 鬼滅 : goodies Demon Slayer ; ハリーポッター : goodies Harry Potter ; フルセット : un seul article « avec tous ses accessoires », pas un lot ; ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}
