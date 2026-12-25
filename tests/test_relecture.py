@@ -959,3 +959,32 @@ def test_relecture_24_12_rejette(article, titre):
 ])
 def test_relecture_24_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 25/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("LV Speedy", "ルイヴィトン スピーディー アンクルージョン M65444 キーリング"),
+    ("Lady Dior classique", "Christian Dior クリスチャンディオール フォンショルダー LADY DIOR レディディオール カナージュ 水色"),
+    ("Lot portefeuilles marques", "【一点物】 バレンシアガ ペーパーミニ レザー 三つ折り 財布 レモンイエロー"),
+    ("Dior wallet", "ディオール「DIOR」折財布・小物用保存袋 2枚組 同サイズ (6952) 正規品 付属品 布袋 内袋 巾着袋 ネイビー 15×20cm"),
+    ("Dior wallet", "ディオール/クリスチャンディオール DIOR/ChristianDior 携帯電話ケース/スマホカバー レディディオール フォンホルダー レザー 財布"),
+    ("Prada wallet", "プラダ PRADA 携帯電話ケース/スマホカバー - レザー 黒 スマートフォンケース 財布"),
+    ("Prada wallet", "PRADA プラダチェーンウォレット 長財布. チェーンのみ"),
+    ("Bottega Veneta wallet", "BOTTEGA VENETA 財布　カード入れ　名刺入れ"),
+    ("Gucci wallet", "GUCCI(グッチ)GGキャンバス 財布 パスポートケース ブラック 252087-F5DIN-1086"),
+])
+def test_relecture_25_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV Speedy", "LOUIS VUITTON ルイヴィトン モノグラム スピーディ40 ボストン"),
+    ("Lady Dior classique", "Christian Dior レディディオール カナージュ ハンドバッグ ブラック"),
+    ("Lot portefeuilles marques", "【2点まとめ】ルイヴィトン　ジッピー・ウォレット　ゴールド＆シルバー"),
+    ("Prada wallet", "プラダ ヴィッテロムーブ 長財布 チェーンウォレット ブルー フラップ"),
+    ("Bottega Veneta wallet", "美品 ボッテガヴェネタ イントレチャート 二つ折り財布 小銭入れ コイン カード"),
+    ("Gucci wallet", "GUCCI グッチ 二つ折り財布 札入れ パスケース"),
+    ("Dior wallet", "Christian Dior カナージュ チェーンウォレット 長財布"),
+])
+def test_relecture_25_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
