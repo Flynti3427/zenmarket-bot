@@ -356,7 +356,7 @@ articles:
     doit_contenir: [サドル, saddle]
     doit_contenir_aussi:
       - [ディオール, dior, オブリーク, oblique, トロッター]   # « Saddle bag » sans marque
-    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ, ジャケット]   # ジャケット : veste « サドルバックポケット » ; コインケース / 小銭入れ : porte-monnaie Saddle
+    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ, ジャケット, ディオール風]   # ディオール風 : copie « style Dior » (« サドルバッグ3点セット ディオール風 ») ; ジャケット : veste « サドルバックポケット » ; コインケース / 小銭入れ : porte-monnaie Saddle
     prix_min_jpy: 20000
     profil: sac
     achat:   { moyen: 500 }
@@ -365,7 +365,7 @@ articles:
   - nom: Lady Dior classique
     recherches: [レディディオール]
     doit_contenir: [レディディオール, レディ ディオール, lady dior]
-    exclure: [財布, ミニ, マイクロ, ポーチ, iphone, コインケース, フラグメントケース, フォンホルダー, カードホルダー, カードケース, キーケース, ウォレット, スマホ, フォン ホルダー, L/QZ, テックホルダー, フォンショルダー]   # フォンショルダー : pochette téléphone à bandoulière « フォンショルダー LADY DIOR » ; テックホルダー : pochette « Lady Dior Tech Holder » (étui accessoires), pas le sac ; L/QZ : montre quartz dame « Lady Dior D90-100 » ; スマホ : accessoires de téléphone ; フォン ホルダー : porte-téléphone (écrit avec espace)
+    exclure: [財布, ミニ, マイクロ, ポーチ, iphone, コインケース, フラグメントケース, フォンホルダー, カードホルダー, カードケース, キーケース, ウォレット, スマホ, フォン ホルダー, L/QZ, テックホルダー, フォンショルダー, スノードーム]   # スノードーム : boule à neige « レディディオールバッグモチーフ » ; フォンショルダー : pochette téléphone à bandoulière « フォンショルダー LADY DIOR » ; テックホルダー : pochette « Lady Dior Tech Holder » (étui accessoires), pas le sac ; L/QZ : montre quartz dame « Lady Dior D90-100 » ; スマホ : accessoires de téléphone ; フォン ホルダー : porte-téléphone (écrit avec espace)
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }

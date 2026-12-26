@@ -988,3 +988,21 @@ def test_relecture_25_12_rejette(article, titre):
 ])
 def test_relecture_25_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 26/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Dior Saddle vintage Oblique", "モノグラム サドルバッグ3点セット ディオール風 ショルダーバッグ i"),
+    ("Lady Dior classique", "Dior スノードーム グリーン レディディオールバッグモチーフ"),
+])
+def test_relecture_26_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Dior Saddle vintage Oblique", "【美品】クリスチャンディオール　サドルバッグ ワンショルダーバッグ　トロッター"),
+    ("Lady Dior classique", "Christian Dior レディディオール 2way ハンドバッグ エナメル"),
+    ("Lady Dior classique", "Dior✨ レディディオール バッグ カナージュ　ブラック　ゴールド　ナイロン"),
+])
+def test_relecture_26_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
