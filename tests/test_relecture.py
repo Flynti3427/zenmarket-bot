@@ -1006,3 +1006,25 @@ def test_relecture_26_12_rejette(article, titre):
 ])
 def test_relecture_26_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 27/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Fendi Mama Baguette vintage", "FENDI マンマ金具 ズッカ柄ブレスレット"),
+    ("LV Speedy", "ルイヴィトン アンプラント スピーディー バンドリエール ノワール シボ革 レザー ベルト ショルダー ストラップ のみ レディース - ISItems【USED】【古着】【中古】50169704"),
+    ("Sac Céline (autre modèle)", "Account My Name CELINE トートバッグ モカ"),
+    ("Sac Céline (autre modèle)", "Account my name is CELINE トートバッグ モカ"),
+    ("Chanel wallet", "シャネル 長財布対応 インナー＆チェーン 110cm シャンパンゴールド"),
+])
+def test_relecture_27_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Fendi Mama Baguette vintage", "FENDI フェンディ マンマバケット ズッカ柄 ショルダーバッグ"),
+    ("LV Speedy", "ルイヴィトン モノグラム アンプラント スピーディ バンドリエール25 ショルダーストラップ付き"),
+    ("Sac Céline (autre modèle)", "セリーヌ CELINE ヴィンテージ トップハンドル 2WAYバッグ レザー 黒 【77393】"),
+    ("Chanel wallet", "CHANEL シャネル キャビアスキン 長財布 ダブル C エンボス ブラック 箱・保証カード付き"),
+])
+def test_relecture_27_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

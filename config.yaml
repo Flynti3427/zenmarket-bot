@@ -65,6 +65,7 @@ exclusions_globales:
   - チャーム
   - キーホルダー
   - ストラップのみ
+  - ストラップ のみ   # bandoulière seule écrite avec une espace (« ショルダー ストラップ のみ »)
   - インナーバッグ
   - バッグインバッグ
   - リメイク
@@ -194,7 +195,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋]   # 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋, my name]   # my name : tote parodique « my name is CELINE » (pas la marque) ; 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -403,7 +404,7 @@ articles:
   - nom: Fendi Mama Baguette vintage
     recherches: [フェンディ マンマバケット, フェンディ ママバケット]
     doit_contenir: [マンマ, ママ, mamma, mama]
-    exclure: [ポーチ, 財布, レザーベルト, バケット風, ピーカブー]   # ピーカブー : sac Peekaboo (autre modèle, « マンマバケット » en mot-clé) ; レザーベルト : ceinture ; バケット風 : sac « style » Mama Baguette
+    exclure: [ポーチ, 財布, レザーベルト, バケット風, ピーカブー, ブレスレット]   # ブレスレット : bracelet « マンマ金具 ズッカ柄ブレスレット » ; ピーカブー : sac Peekaboo (autre modèle, « マンマバケット » en mot-clé) ; レザーベルト : ceinture ; バケット風 : sac « style » Mama Baguette
     prix_min_jpy: 5000
     profil: sac
     achat:   { moyen: 200 }
@@ -500,7 +501,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース, マグセーフ, チェーンミニウォレット, card case, クロスバッグ]   # クロスバッグ : mini sac à chaîne « チェーン カードウォレット クロスバッグ » ; チェーンミニウォレット : mini wallet à chaîne (salon WOC) ; card case : porte-cartes ; マグセーフ : porte-cartes MagSafe pour téléphone ; チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース, マグセーフ, チェーンミニウォレット, card case, クロスバッグ, 長財布対応]   # 長財布対応 : insert + chaîne « 長財布対応 インナー＆チェーン » vendus seuls ; クロスバッグ : mini sac à chaîne « チェーン カードウォレット クロスバッグ » ; チェーンミニウォレット : mini wallet à chaîne (salon WOC) ; card case : porte-cartes ; マグセーフ : porte-cartes MagSafe pour téléphone ; チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
