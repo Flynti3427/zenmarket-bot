@@ -1028,3 +1028,24 @@ def test_relecture_27_12_rejette(article, titre):
 ])
 def test_relecture_27_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 28/12/2026
+@pytest.mark.parametrize("article,titre", [
+    ("Céline Triomphe cuir", "【CELINE】セリーヌ トリオンフ ジュエリートレイ 小物入れ"),
+    ("Sac Céline (autre modèle)", "J&C JackyCeline ジャッキーセリーヌ トートバッグ レザー ショルダーバッグ 2WAY カバン 鞄"),
+    ("Gucci Jackie vintage", "グッチ GUCCI ショルダーバッグ トートバッグ GGキャンバス シェリーライン ジャッキー まとめ セット 8点 ブランド"),
+    ("Prada wallet", "プラダ　財布の紐　ストラップ"),
+])
+def test_relecture_28_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Céline Triomphe cuir", "【美品】セリーヌ トリオンフチェーン ショルダーバッグ レザー 黒 肩掛け"),
+    ("Sac Céline (autre modèle)", "CELINE 2WAY ショルダーバッグ ブラック"),
+    ("Gucci Jackie vintage", "GUCCI グッチ ジャッキー レザー ショルダーバッグ 0013734"),
+    ("Prada wallet", "PRADA サフィアーノレザー 長財布 パスケース付き レッド"),
+])
+def test_relecture_28_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

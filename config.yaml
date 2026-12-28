@@ -195,7 +195,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋, my name]   # my name : tote parodique « my name is CELINE » (pas la marque) ; 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋, my name, ジャッキーセリーヌ, jackyceline]   # ジャッキーセリーヌ / jackyceline : sac de la marque « J&C JackyCeline », pas Céline ; my name : tote parodique « my name is CELINE » (pas la marque) ; 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -301,7 +301,7 @@ articles:
   - nom: Gucci Jackie vintage
     recherches: [グッチ ジャッキー]
     doit_contenir: [ジャッキー, jackie]
-    exclure: [財布, ポーチ, ウォレット, 手帳カバー, スカート, キーリング]   # スカート : jupe « ジャッキー » ; キーリング : porte-clés Jackie ; ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
+    exclure: [財布, ポーチ, ウォレット, 手帳カバー, スカート, キーリング, まとめ]   # まとめ : lot de plusieurs sacs (« ジャッキー まとめ セット 8点 ») ; スカート : jupe « ジャッキー » ; キーリング : porte-clés Jackie ; ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
     prix_min_jpy: 8000
     profil: sac
     achat:   { moyen: 400 }
@@ -451,7 +451,7 @@ articles:
   - nom: Céline Triomphe cuir
     recherches: [セリーヌ トリオンフ レザー バッグ]
     doit_contenir: [トリオンフ, triomphe]
-    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル, テキスタイル, ブギーバッグ, リップケース, デニム, スマホ]   # デニム : Triomphe en jean, pas en cuir ; スマホ : sac pour téléphone « スマホショルダー » ; リップケース : étui à rouge à lèvres à chaîne ; ブギーバッグ : sac Boogie (autre modèle) avec plaque Triomphe ; テキスタイル : Triomphe en toile (« トリオンフ テキスタイル »), pas en cuir ; 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
+    exclure: [キャンバス, 財布, ポーチ, マカダム, PVC, ウォレット, ベルト, ブレスレット, コインケース, ローファー, シューズ, カードホルダー, カードケース, ジップアラウンド, 三つ折り, ボトル, テキスタイル, ブギーバッグ, リップケース, デニム, スマホ, ジュエリートレイ]   # ジュエリートレイ : vide-poche / plateau à bijoux Triomphe ; デニム : Triomphe en jean, pas en cuir ; スマホ : sac pour téléphone « スマホショルダー » ; リップケース : étui à rouge à lèvres à chaîne ; ブギーバッグ : sac Boogie (autre modèle) avec plaque Triomphe ; テキスタイル : Triomphe en toile (« トリオンフ テキスタイル »), pas en cuir ; 三つ折り : wallet trifold Triomphe ; ボトル : bouteille à sangle (pas un sac) ; ジップアラウンド : wallet zippé Triomphe (titre tronqué « ウォ ») ; カードホルダー, カードケース : porte-cartes Triomphe ; ローファー, シューズ : chaussures à chaîne Triomphe ; ウォレット : wallets Triomphe ; ceintures et bracelets Triomphe ; コインケース : porte-monnaie
     prix_min_jpy: 30000
     profil: sac
     achat:   { moyen: 700 }
@@ -537,7 +537,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [プラダ, prada]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ, busta, idホルダー, スマホカバー]   # スマホカバー : étui de téléphone « 携帯電話ケース/スマホカバー » ; idホルダー : étui pass / porte-badge « パスケース カード IDホルダー » ; busta : pochette zippée « BUSTA CON LAMPO » ; ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ, busta, idホルダー, スマホカバー, 財布の紐]   # 財布の紐 : lanière / sangle de portefeuille vendue seule ; スマホカバー : étui de téléphone « 携帯電話ケース/スマホカバー » ; idホルダー : étui pass / porte-badge « パスケース カード IDホルダー » ; busta : pochette zippée « BUSTA CON LAMPO » ; ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
     prix_min_jpy: 1000
     profil: petit
     achat: {}
