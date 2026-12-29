@@ -110,6 +110,7 @@ exclusions_globales:
   - 購入不可    # « 確認用・購入不可 » : page photo pour un acheteur, pas à vendre
   - 様専用      # « 〇〇様専用 » : annonce réservée à un acheteur précis, pas achetable
   - 様 専用     # même chose avec une espace (« ♡KYK♡様 専用 COACH … »)
+  - さん専用    # même chose avec « さん » (« リコピンさん専用、CELINE トリオンフ … »)
   - チェーンのみ  # chaîne seule (« チェーンウォレット 長財布. チェーンのみ »)
 
 articles:
@@ -148,7 +149,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ, 布袋 長財布, スマホケース]   # スマホケース : lot « 二つ折り財布 トートバッグ スマホケース 3点 » de plusieurs marques ; 布袋 長財布 : dustbag en tissu pour long wallet vendu seul ; ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ, 布袋 長財布, スマホケース, ヴィトン 布袋]   # ヴィトン 布袋 : dustbag seul « 財布 保存袋 ヴィトン 布袋 » ; スマホケース : lot « 二つ折り財布 トートバッグ スマホケース 3点 » de plusieurs marques ; 布袋 長財布 : dustbag en tissu pour long wallet vendu seul ; ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -301,7 +302,7 @@ articles:
   - nom: Gucci Jackie vintage
     recherches: [グッチ ジャッキー]
     doit_contenir: [ジャッキー, jackie]
-    exclure: [財布, ポーチ, ウォレット, 手帳カバー, スカート, キーリング, まとめ]   # まとめ : lot de plusieurs sacs (« ジャッキー まとめ セット 8点 ») ; スカート : jupe « ジャッキー » ; キーリング : porte-clés Jackie ; ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
+    exclure: [財布, ポーチ, ウォレット, 手帳カバー, スカート, キーリング, まとめ, レザーベルト, 携帯 ケース]   # レザーベルト : ceinture « ジャッキー レザーベルト ピストン » ; 携帯 ケース : étui de téléphone « Mobile 携帯 ケース » ; まとめ : lot de plusieurs sacs (« ジャッキー まとめ セット 8点 ») ; スカート : jupe « ジャッキー » ; キーリング : porte-clés Jackie ; ウォレット = portefeuille Jackie, pas le sac ; 手帳カバー : couverture d'agenda
     prix_min_jpy: 8000
     profil: sac
     achat:   { moyen: 400 }
@@ -501,7 +502,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [シャネル, chanel]   # la marque doit être dans le titre
-    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース, マグセーフ, チェーンミニウォレット, card case, クロスバッグ, 長財布対応]   # 長財布対応 : insert + chaîne « 長財布対応 インナー＆チェーン » vendus seuls ; クロスバッグ : mini sac à chaîne « チェーン カードウォレット クロスバッグ » ; チェーンミニウォレット : mini wallet à chaîne (salon WOC) ; card case : porte-cartes ; マグセーフ : porte-cartes MagSafe pour téléphone ; チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
+    exclure: [チェーンウォレット, チェーン ウォレット, ウォレットオンチェーン, ウォレット オン チェーン, woc, ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 名刺入れ, フォンケース, マトラッセ風, パスポートケース, マイケルコース, 財布 ボックス, カードホルダー, チェーンショルダー, 巾着, 靴, ショルダーバッグ, ショルダーウォレット, フラグメントケース, マグセーフ, チェーンミニウォレット, card case, クロスバッグ, 長財布対応, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 長財布対応 : insert + chaîne « 長財布対応 インナー＆チェーン » vendus seuls ; クロスバッグ : mini sac à chaîne « チェーン カードウォレット クロスバッグ » ; チェーンミニウォレット : mini wallet à chaîne (salon WOC) ; card case : porte-cartes ; マグセーフ : porte-cartes MagSafe pour téléphone ; チェーン ウォレット : WOC écrit en deux mots (salon WOC) ; ショルダーバッグ / ショルダーウォレット : WOC ou sac à chaîne (salon WOC) ; フラグメントケース : porte-cartes ; チェーンショルダー : WOC / sac à chaîne (salon WOC) ; 巾着 : pochette Chanel offerte avec un wallet d'une autre marque ; 靴 : chaussures avec mots-clés ; カードホルダー : porte-cartes ; 財布 ボックス : boîte de wallet + emballage seuls ; マイケルコース : wallet Michael Kors avec « CHANEL » en mot-clé ; マトラッセ風 : imitation ; パスポートケース : étui passeport ; 名刺入れ : porte-cartes de visite ; フォンケース : étui de téléphone à chaîne
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -513,7 +514,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ディオール, dior]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ, リモワ, ディオール フラグメントケース, ロエベ, 小物用保存袋, スマホカバー]   # 小物用保存袋 : lot de 2 dustbags « 折財布・小物用保存袋 2枚組 » ; スマホカバー : étui de téléphone « フォンホルダー » ; ロエベ : wallet Loewe avec « DIOR » en mot-clé ; ディオール フラグメントケース : porte-cartes « フラグメントケース » ; リモワ : étui aluminium Dior × Rimowa « パーソナルクラッチ », pas un portefeuille ; マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ, リモワ, ディオール フラグメントケース, ロエベ, 小物用保存袋, スマホカバー, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ボストンハンドバッグ]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 小物用保存袋 : lot de 2 dustbags « 折財布・小物用保存袋 2枚組 » ; スマホカバー : étui de téléphone « フォンホルダー » ; ロエベ : wallet Loewe avec « DIOR » en mot-clé ; ディオール フラグメントケース : porte-cartes « フラグメントケース » ; リモワ : étui aluminium Dior × Rimowa « パーソナルクラッチ », pas un portefeuille ; マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -525,7 +526,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [グッチ, gucci, マーモント]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set, furla, 名刺入れ, 財布+ショルダーバッグ, 財布 2点, 金属タグ, マグセーフ, パスポートケース]   # パスポートケース : étui passeport « 財布 パスポートケース » ; 金属タグ : tirette métal seule ; マグセーフ : porte-cartes MagSafe pour téléphone ; 財布 2点 : lot « グッチ ブルガリ 長財布 二つ折り財布 2点 » ; furla : lot avec un sac Furla ; 名刺入れ : porte-cartes de visite ; 財布+ショルダーバッグ : lot wallet + sac ; wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 濱野, ペンケース, アートブック, パスポート入れ, スーパーミニ, チェーンショルダーバッグ, passport case, m.c.case, マネークリップ シルバー, パオログッチ, wallet 2 set, furla, 名刺入れ, 財布+ショルダーバッグ, 財布 2点, 金属タグ, マグセーフ, パスポートケース, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ボストンハンドバッグ, トート ハンドバッグ, ハンドバッグ スエード, ショルダーバッグ gg]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; パスポートケース : étui passeport « 財布 パスポートケース » ; 金属タグ : tirette métal seule ; マグセーフ : porte-cartes MagSafe pour téléphone ; 財布 2点 : lot « グッチ ブルガリ 長財布 二つ折り財布 2点 » ; furla : lot avec un sac Furla ; 名刺入れ : porte-cartes de visite ; 財布+ショルダーバッグ : lot wallet + sac ; wallet 2 set : lot de 2 wallets ; パオログッチ : Paolo Gucci, autre marque ; passport case : étui passeport ; m.c.case : porte-cartes (« M.C.CASE … WALLETS ») ; マネークリップ シルバー : pince à billets en métal seule ; スーパーミニ / チェーンショルダーバッグ : sacs à bandoulière (Emblem Super Mini, Ophidia) avec « 財布 » en mot-clé ; パスポート入れ : étui passeport ; 濱野 : marque Hamano (titre « グッチプラダ » pour le référencement) ; ペンケース : trousse ; アートブック : magazine « Wallet »
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -537,7 +538,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [プラダ, prada]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ, busta, idホルダー, スマホカバー, 財布の紐]   # 財布の紐 : lanière / sangle de portefeuille vendue seule ; スマホカバー : étui de téléphone « 携帯電話ケース/スマホカバー » ; idホルダー : étui pass / porte-badge « パスケース カード IDホルダー » ; busta : pochette zippée « BUSTA CON LAMPO » ; ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ミュウミュウ, miu miu, miumiu, 濱野, フェラガモ, プラダ フラグメントケース, prada フラグメントケース, ジャンク コーチ, busta, idホルダー, スマホカバー, 財布の紐, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 財布の紐 : lanière / sangle de portefeuille vendue seule ; スマホカバー : étui de téléphone « 携帯電話ケース/スマホカバー » ; idホルダー : étui pass / porte-badge « パスケース カード IDホルダー » ; busta : pochette zippée « BUSTA CON LAMPO » ; ジャンク コーチ : lot de sacs et wallets abîmés de plusieurs marques ; プラダ フラグメントケース : porte-cartes (pas « 二つ折り財布 フラグメントケース », vrai portefeuille) ; Miu Miu n'est pas Prada ; フェラガモ : Ferragamo (titre « PRADA … フェラガモ »)
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -549,7 +550,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [サンローラン, サン ローラン, saint laurent, saintlaurent, ysl]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, フラグメントケース, ショルダーバッグ変換, 二つ折り名刺入れ, paris パスケース]   # paris パスケース : étui pass / porte-cartes (pas « パスケース付き 長財布 ») ; ショルダーバッグ変換 : kit insert + sangle pour transformer un wallet en sac ; 二つ折り名刺入れ : porte-cartes de visite ; フラグメントケース : porte-cartes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, フラグメントケース, ショルダーバッグ変換, 二つ折り名刺入れ, paris パスケース, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ショルダーバッグ ピーブイシー]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; paris パスケース : étui pass / porte-cartes (pas « パスケース付き 長財布 ») ; ショルダーバッグ変換 : kit insert + sangle pour transformer un wallet en sac ; 二つ折り名刺入れ : porte-cartes de visite ; フラグメントケース : porte-cartes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -561,7 +562,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [フェンディ, fendi]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, pouch, 好きにも]   # 好きにも : « FENDI好きにも » = article d'une autre marque (Coach) ; pouch : pochette « Chain Pouch »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, pouch, 好きにも, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 好きにも : « FENDI好きにも » = article d'une autre marque (Coach) ; pouch : pochette « Chain Pouch »
     prix_min_jpy: 1000
     profil: petit
     achat: {}

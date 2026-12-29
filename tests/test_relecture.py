@@ -1049,3 +1049,44 @@ def test_relecture_28_12_rejette(article, titre):
 ])
 def test_relecture_28_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 29/12/2026
+@pytest.mark.parametrize("article,titre", [
+    # sacs d'un vendeur qui ajoute « 財布 » au titre (codes AE073, 955AB…)
+    ("Gucci wallet", "グッチ ショルダークロスボディーバッグ GGキャンバス レザー 財布 ブラック AE073"),
+    ("Gucci wallet", "グッチ バンブー ショルダーハンドバッグ キャンバス レザー 財布 ブラック AD954"),
+    ("Gucci wallet", "グッチ ミニ ボストンハンドバッグ スエード レザー 財布 ピンク ベージュ AE113"),
+    ("Gucci wallet", "グッチ シェリーライン トート ハンドバッグ キャンバス レザー 財布 ホワイト AE032"),
+    ("Gucci wallet", "グッチ ヴィンテージ バンブー ハンドバッグ スエード レザー 財布 ブラック AE067"),
+    ("Gucci wallet", "グッチ ショルダーバッグ GGキャンバス レザー 財布 ブラック AE074"),
+    ("Chanel wallet", "シャネル ニュウ トラベル ライン ショルダートートバッグ ナイロン レザー 財布 ブラック AD276"),
+    ("Chanel wallet", "シャネル ラムスキン マトラッセ チェーン ウエストボディーバッグ 財布 ブラック 599AB"),
+    ("Dior wallet", "ディオール トロッター ボストンハンドバッグ キャンバス レザー 財布 ネイビーブルー 441AC"),
+    ("Dior wallet", "ディオール ヴィンテージ 巾着型 バックパック 財布 レザー レッド AA541"),
+    ("Prada wallet", "プラダ ナイロン レザー バックパック 財布 ブラック AE042"),
+    ("Saint Laurent wallet", "イヴサンローラン 財布 ショルダーバッグ ピーブイシー レザー ブラック ブラウン AD681"),
+    ("Fendi wallet", "フェンディ ズッカ柄 ショルダートートバッグ キャンバス レザー 財布 ベージュ AD952"),
+    # dustbag LV seul, annonce réservée, ceinture et étui de téléphone Jackie
+    ("LV portefeuille (wallet)", "LOUIS VUITTON 財布 保存袋 ヴィトン 布袋"),
+    ("Céline wallet", "リコピンさん専用、CELINE トリオンフ ラージ ジップウォレット"),
+    ("Gucci Jackie vintage", "極美品 GUCCI グッチ ジャッキー レザーベルト ピストン 黒 758543"),
+    ("Gucci Jackie vintage", "グッチ ジャッキー ショルダー Mobile 携帯 ケース バッグ レザー ブラック AC533"),
+])
+def test_relecture_29_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    # vrais portefeuilles du même vendeur et d'autres : toujours gardés
+    ("Chanel wallet", "シャネル CC ロゴ レザー 長財布 ブラック 604AB"),
+    ("Dior wallet", "ディオール トロッター 二つ折り財布 財布 キャンバス レザー グレー 017AC"),
+    ("Saint Laurent wallet", "サンローラン ヴィンテージ 三つ折り財布 財布 レザー ブラック 452AB"),
+    ("Gucci wallet", "GUCCI GGマーモント チェーンウォレット長財布 レザー ベージュ 497985"),
+    ("Prada wallet", "PRADA 長財布 ラウンドファスナー サフィアーノ ブルー レザー 財布"),
+    ("LV portefeuille (wallet)", "【1円スタート/未使用】LOUIS VUITTON ルイヴィトン ジッピーウォレット N83304 コンビレザー 箱 保存袋 領収証付 長財布"),
+    ("Céline wallet", "CELINE セリーヌ ミディアム ストラップウォレット 二つ折り財布"),
+    ("Gucci Jackie vintage", "グッチ ジャッキー ショルダートートバッグ GGキャンバス レザー 0021074 ブラック AE710"),
+])
+def test_relecture_29_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
