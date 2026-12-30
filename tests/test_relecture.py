@@ -1090,3 +1090,45 @@ def test_relecture_29_12_rejette(article, titre):
 ])
 def test_relecture_29_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 30/12/2026
+@pytest.mark.parametrize("article,titre", [
+    # sacs Chloé du vendeur qui ajoute « 財布 » au titre (codes AB793, AD377…)
+    ("Chloé wallet", "クロエ パディントン レザー ショルダーハンドバッグ 財布 ホワイト AB793"),
+    ("Chloé wallet", "クロエ ショルダークロスボディーバッグ 財布 レザー ブラック AD377"),
+    ("Chloé wallet", "クロエ エテル 2Way ショルダー クロスボディ ハンドバッグ 財布 レザー ゴールド AC761"),
+    ("Chloé wallet", "クロエ エルシー チェーン ショルダークロスボディーバッグ 財布 レザー ピンク 687AB"),
+    ("Chloé wallet", "クロエ リトルホース ショルダー ウエストボディーバッグ レザー 財布 レッド AE127"),
+    # lot multi-marques, sac Mamma Baguette, porte-monnaie LV
+    ("Fendi wallet", "FURLA フルラ FENDI フェンディ JIMMY CHOO 他 財布 8点"),
+    ("Fendi wallet", "【良品】FENDI フェンディ ショルダーバッグ ショルダーウォレット マンマバケット ズッカ キャンバス レザー ブラウン"),
+    ("LV portefeuille (wallet)", "ルイヴィトン モノグラム コインケース 財布"),
+    # annonces réservées à un acheteur
+    ("Chanel wallet", "みかどん様ご専用　シャネル マトラッセ スモールウォレット キャビアスキン"),
+    ("Coach wallet", "【けけ様】専用COACH 長財布 シグネチャー ブ"),
+    # ceintures, porte-cartes, autre marque, housse à costume
+    ("Dior Saddle vintage Oblique", "Christian Dior サドルベルト ブラック"),
+    ("Gucci Dionysus toile GG", "GUCCI グッチ ディオニュソス チェーンウォレット カードケース GG"),
+    ("Sac Céline (autre modèle)", "キャセリーヌ、スカジャンバッグ、石川さとみ"),
+    ("Sac Céline (autre modèle)", "希少・正規品CELINE 馬車金具 ダブルバックル レザーベルト ボルドー 80"),
+    ("Prada Tessuto vintage nylon", "PRADA プラダ テスートナイロン ガーメントバッグ ガーメントケース スーツカバー ブラック系 GB7468"),
+])
+def test_relecture_30_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chloé wallet", "Chloé パディントン ブラック レザー 長財布 A604"),
+    ("Chloé wallet", "【Chloe】クロエ 箱・保存袋付き リリィ 長財布 レザー リボン金具 ラウンドファスナー"),
+    ("Fendi wallet", "【美品】フェンディ　マンマバケット　 長財布　エンボス　シルバー"),
+    ("Fendi wallet", "FENDI フェンディ ズッカ柄 マンマバケット　折り財布 キャンバス FF金具"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ジッピーウォレット"),
+    ("Chanel wallet", "シャネル マトラッセ スモールウォレット キャビアスキン 専用箱付き"),
+    ("Dior Saddle vintage Oblique", "Dior オブリーク サドルバッグ ショルダーバッグ"),
+    ("Gucci Dionysus toile GG", "GUCCI グッチ ディオニュソス GGスプリーム ショルダーバッグ"),
+    ("Sac Céline (autre modèle)", "CELINE 16 セーズ スモール ショルダーバッグ"),
+    ("Prada Tessuto vintage nylon", "PRADA プラダ テスートナイロン トートバッグ 三角ロゴ グリーン"),
+])
+def test_relecture_30_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

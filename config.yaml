@@ -110,6 +110,8 @@ exclusions_globales:
   - 購入不可    # « 確認用・購入不可 » : page photo pour un acheteur, pas à vendre
   - 様専用      # « 〇〇様専用 » : annonce réservée à un acheteur précis, pas achetable
   - 様 専用     # même chose avec une espace (« ♡KYK♡様 専用 COACH … »)
+  - 様ご専用    # même chose (« みかどん様ご専用　シャネル マトラッセ … »)
+  - 様】専用    # même chose (« 【けけ様】専用COACH 長財布 … »)
   - さん専用    # même chose avec « さん » (« リコピンさん専用、CELINE トリオンフ … »)
   - チェーンのみ  # chaîne seule (« チェーンウォレット 長財布. チェーンのみ »)
 
@@ -149,7 +151,7 @@ articles:
     doit_contenir: [財布, wallet, ウォレット, ポルトフォイユ]
     doit_contenir_aussi:
       - [ヴィトン, vuitton]   # la marque doit être dans le titre
-    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ, 布袋 長財布, スマホケース, ヴィトン 布袋]   # ヴィトン 布袋 : dustbag seul « 財布 保存袋 ヴィトン 布袋 » ; スマホケース : lot « 二つ折り財布 トートバッグ スマホケース 3点 » de plusieurs marques ; 布袋 長財布 : dustbag en tissu pour long wallet vendu seul ; ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
+    exclure: [まとめ, セット, キーケース, カードケース, 点以上, ファスナープル, トランプ, 箱 化粧箱, 枚組, 長財布ケース, 入っていたケース, 財布サイズ, ジッピー コインパース, ジッピーコインパース, ジッピー・コインパース, ポルトモネ・プラ, ポルトモネ プラ, 布袋 長財布, スマホケース, ヴィトン 布袋, コインケース 財布]   # コインケース 財布 : porte-monnaie « モノグラム コインケース 財布 » ; ヴィトン 布袋 : dustbag seul « 財布 保存袋 ヴィトン 布袋 » ; スマホケース : lot « 二つ折り財布 トートバッグ スマホケース 3点 » de plusieurs marques ; 布袋 長財布 : dustbag en tissu pour long wallet vendu seul ; ポルトモネ・プラ : porte-monnaie plat (コインケース) ; ジッピー コインパース : porte-monnaie Zippy Coin Purse ; 財布サイズ : boîte cadeau + dustbag « (長財布サイズ) » vendus seuls ; 長財布ケース / 入っていたケース : boîte ou étui de rangement vendu seul ; 枚組 : lot de housses « 保存袋 3枚組 » ; 箱 化粧箱 : boîtes et pochettes seules ; カードケース : porte-cartes ; 点以上 : gros lots « 230点以上 » ; ファスナープル : tirette seule ; トランプ : carte à jouer
     prix_min_jpy: 1000
     profil: petit
     achat:   { tres_bon: [50, 60], moyen: [40, 50] }   # 8/10 = avec boîte
@@ -196,7 +198,7 @@ articles:
     doit_contenir: [セリーヌ, celine, céline]
     doit_contenir_aussi:
       - [バッグ, バック, ショルダー, クラッチ, トート, サック, リュック, ポシェット, ボストン, bag]   # un vrai sac (pas jupe, chemisier, dustbag)
-    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋, my name, ジャッキーセリーヌ, jackyceline]   # ジャッキーセリーヌ / jackyceline : sac de la marque « J&C JackyCeline », pas Céline ; my name : tote parodique « my name is CELINE » (pas la marque) ; 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
+    exclure: [財布, マカダム, macadam, トリオンフ, ラゲージ, ポーチ, 非売品, ガーメント, ベルトバックル, 巾着 保存袋, ショルダーストラップ, リバティ, リバーシブル ベルト, でお探しの方, お買い物バッグ, ニット, まとめ, ノエビア, ロング ウォレット, スマホ, ランドリーバッグ, 保存袋 巾着袋, my name, ジャッキーセリーヌ, jackyceline, キャセリーヌ, レザーベルト]   # キャセリーヌ : autre marque (« キャセリーヌ、スカジャンバッグ ») ; レザーベルト : ceinture « 馬車金具 ダブルバックル レザーベルト » ; ジャッキーセリーヌ / jackyceline : sac de la marque « J&C JackyCeline », pas Céline ; my name : tote parodique « my name is CELINE » (pas la marque) ; 保存袋 巾着袋 : dustbag vendu seul ; ランドリーバッグ : sac à linge en tissu (巾着袋) ; スマホ : étui de téléphone à bandoulière ; ロング ウォレット : portefeuille long « mini clutch bag » ; ノエビア : tote promo Noevir ; まとめ : lot de sacs de plusieurs marques ; ニット : pull (« バックリボン ») ; お買い物バッグ : boîte + sac shopping en papier ; でお探しの方 : annonce « pour ceux qui cherchent CELINE… » (bourrage de marques) ; modèles suivis à part ; 非売品 = objet promo ; housse à vêtements, boucle de ceinture, dustbag, bandoulière seule ; リバティ : tissu Liberty « Celine » (pas la marque) ; ceinture réversible
     prix_min_jpy: 3000
     profil: sac
     achat:   { tres_bon: null, moyen: 115 }
@@ -284,7 +286,7 @@ articles:
   - nom: Prada Tessuto vintage nylon
     recherches: [プラダ テスート ナイロン バッグ]
     doit_contenir: [テスート, tessuto, ナイロン, nylon]
-    exclure: [財布, リエディション, ポーチ, キーケース]   # キーケース : porte-clés
+    exclure: [財布, リエディション, ポーチ, キーケース, ガーメント]   # ガーメント : housse à costume « ガーメントバッグ スーツカバー » ; キーケース : porte-clés
     prix_min_jpy: 3000
     profil: sac
     achat:   { moyen: 150 }
@@ -311,7 +313,7 @@ articles:
   - nom: Gucci Dionysus toile GG
     recherches: [グッチ ディオニュソス]
     doit_contenir: [ディオニュソス, dionysus]
-    exclure: [財布, ポーチ, コインケース]   # コインケース : porte-monnaie à chaîne
+    exclure: [財布, ポーチ, コインケース, カードケース]   # カードケース : porte-cartes / chaîne « ディオニュソス チェーンウォレット カードケース » ; コインケース : porte-monnaie à chaîne
     prix_min_jpy: 15000
     profil: sac
     achat:   { moyen: 350 }
@@ -358,7 +360,7 @@ articles:
     doit_contenir: [サドル, saddle]
     doit_contenir_aussi:
       - [ディオール, dior, オブリーク, oblique, トロッター]   # « Saddle bag » sans marque
-    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ, ジャケット, ディオール風]   # ディオール風 : copie « style Dior » (« サドルバッグ3点セット ディオール風 ») ; ジャケット : veste « サドルバックポケット » ; コインケース / 小銭入れ : porte-monnaie Saddle
+    exclure: [財布, カードケース, ポーチ, コインケース, 小銭入れ, ジャケット, ディオール風, サドルベルト]   # サドルベルト : ceinture Saddle (« Christian Dior サドルベルト ») ; ディオール風 : copie « style Dior » (« サドルバッグ3点セット ディオール風 ») ; ジャケット : veste « サドルバックポケット » ; コインケース / 小銭入れ : porte-monnaie Saddle
     prix_min_jpy: 20000
     profil: sac
     achat:   { moyen: 500 }
@@ -562,7 +564,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [フェンディ, fendi]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, pouch, 好きにも, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 好きにも : « FENDI好きにも » = article d'une autre marque (Coach) ; pouch : pochette « Chain Pouch »
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, pouch, 好きにも, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, furla, ショルダーバッグ ショルダーウォレット]   # furla : lot de 8 wallets « FURLA … FENDI … JIMMY CHOO 他 財布 8点 » ; ショルダーバッグ ショルダーウォレット : sac Mamma Baguette « ショルダーバッグ ショルダーウォレット マンマバケット … ミニバッグ » (les wallets Mamma Baguette restent) ; バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 好きにも : « FENDI好きにも » = article d'une autre marque (Coach) ; pouch : pochette « Chain Pouch »
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -598,7 +600,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [クロエ, chloe, chloé]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, カードホルダー, シーバイクロエ, see by, seebychlo]   # カードホルダー : porte-cartes ; シーバイクロエ / see by : See by Chloé (ligne diffusion, pas Chloé)
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, カードホルダー, シーバイクロエ, see by, seebychlo, バッグ 財布, クロスボディ, ショルダーハンドバッグ, ボディーバッグ, トートバッグ, バックパック]   # バッグ 財布, クロスボディ, ショルダーハンドバッグ, ボディーバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« パディントン レザー ショルダーハンドバッグ 財布 … AB793 ») ; カードホルダー : porte-cartes ; シーバイクロエ / see by : See by Chloé (ligne diffusion, pas Chloé)
     prix_min_jpy: 1000
     profil: petit
     achat: {}
