@@ -1132,3 +1132,25 @@ def test_relecture_30_12_rejette(article, titre):
 ])
 def test_relecture_30_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- relecture du 01/01/2027
+@pytest.mark.parametrize("article,titre", [
+    # dustbags LV vendus seuls
+    ("LV portefeuille (wallet)", "ルイヴィトン 保存袋 布袋 財布・小物用"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン 保存袋 キャメル 財布 ブラウン 茶色"),
+    # goodies Sanrio (pas un lot de marques)
+    ("Lot portefeuilles marques", "【未使用★早い者勝ち】サンリオ 財布 5点セット まとめ売り 19000円相当"),
+])
+def test_relecture_01_01_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("LV portefeuille (wallet)", "（ほぼ極美品）LOUIS VUITTON ルイヴィトン ダミエ アズール ジッピーウォレット 長財布　メンズ　レディース　ラウンドファスナー"),
+    ("LV portefeuille (wallet)", "【1円スタート/未使用】LOUIS VUITTON ルイヴィトン ジッピーウォレット N83304 コンビレザー 箱 保存袋 領収証付 長財布"),
+    ("Lot portefeuilles marques", "COACH コーチ 財布 3点 セット 長財布 二つ折り 花柄 レザー まとめ"),
+    ("Lot portefeuilles marques", "財布　バッグ まとめ売り PaulSmith BURBERRY等 ブランド品含む"),
+])
+def test_relecture_01_01_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
