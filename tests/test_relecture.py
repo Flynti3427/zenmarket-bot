@@ -1154,3 +1154,27 @@ def test_relecture_01_01_rejette(article, titre):
 ])
 def test_relecture_01_01_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- rapport du 31/12/2026 (relu le 01/01/2027)
+@pytest.mark.parametrize("article,titre", [
+    ("Chloé Paddington vintage", "Chloé キーケース パディントン ブラック"),
+    ("LV portefeuille (wallet)", "LOUIS VUITTON ルイヴィトン モノグラム コインケース ミニ財布"),
+    ("LV portefeuille (wallet)", "Louis Vuitton マルチカラー ホワイト　コインケース　ミニ財布"),
+    ("Chanel wallet", "CHANEL ショップ袋　二つ折り財布サイズ"),
+    ("Dior wallet", "【未開封新品】ディオール レザー風 ウォレット型 L字ファスナー ピンクベージュ"),
+    ("Lot portefeuilles marques", "バインダー財布 // 財布・バインダーまとめ"),
+])
+def test_relecture_31_12_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Chloé Paddington vintage", "Chloe クロエ パディントン ブラック ハンドバッグ レディース ブランド"),
+    ("LV portefeuille (wallet)", "【リペア用】ルイヴィトン アンプラント 長財布 コインケース付き 白"),
+    ("Chanel wallet", "シャネル CHANEL クラシック ロング ジップウォレット AP0242 ブラック ゴールド金具 キャビア レディース 長財布"),
+    ("Dior wallet", "Christian Dior ディオール サドル 三つ折り 財布 ロゴ"),
+    ("Lot portefeuilles marques", "FURLA フルラ など 財布 2点セット ピンク ブラウン レザー まとめ売り"),
+])
+def test_relecture_31_12_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
