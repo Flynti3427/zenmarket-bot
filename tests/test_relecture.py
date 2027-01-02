@@ -1178,3 +1178,32 @@ def test_relecture_31_12_rejette(article, titre):
 ])
 def test_relecture_31_12_garde(article, titre):
     assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+# ------------------------------------------------- rapport du 02/01/2027
+@pytest.mark.parametrize("article,titre", [
+    ("Bottega Veneta Cassette", "BOTTEGA VENETA(ボッテガヴェネタ) 名刺入れ美品  カセット グレー 編み込み レザー"),
+    ("Dior wallet", "DIOR 箱　財布"),
+    ("Saint Laurent wallet", "カルティエ 保存袋 冊子 FURLA 財布 YSL 本体のみ 遺品整理"),
+    ("Bottega Veneta wallet", "財布にも♪大容量★BOTTEGA VENETAクラッチバッグ　グレー"),
+    ("Gucci wallet", "【専用】GUCCI ★ 二つ折り財布"),
+    ("Céline wallet", "セリーヌ トリオンフ トリオンフ キャンバス カード ホルダー 財布 タン 10B702CLY"),
+    ("Céline wallet", "セリーヌ トリオンフ キャンバス ラムスキン リムーバブル カードホルダー コインパース 財布 タン"),
+    ("Lot portefeuilles marques", "【まとめ割】 鈴本美愉　Muleau ムル　ミニ財布"),
+])
+def test_relecture_02_01_rejette(article, titre):
+    assert not correspond(ARTICLES[article], L(titre, price=60000), EXCL)
+
+
+@pytest.mark.parametrize("article,titre", [
+    ("Bottega Veneta Cassette", "1円 BOTTEGA VENETA ボッテガヴェネタ レザー パデッド カセット クロスボディ ショルダーバッグ レディース ライトパープル系 BX1798"),
+    ("Dior wallet", "【未使用】Christian Dior トロッター 折り財布 希少品"),
+    ("Dior wallet", "新品未使用　タグ付　Christian Dior 長財布 カナージュ ゴールド"),
+    ("Saint Laurent wallet", "箱付き サンローラン 三つ折り財布 黒 カサンドラ コンパクト レザー YSL"),
+    ("Bottega Veneta wallet", "【美品・箱袋付】ボッテガヴェネタ イントレチャート 二つ折り財布 ボルドー"),
+    ("Gucci wallet", "GUCCI グッチ GGキャンバス 二つ折り財布 ロゴプレート 箱付き"),
+    ("Céline wallet", "CELINE コイン入れ付きコンパクトウォレット トリオンフ"),
+    ("Lot portefeuilles marques", "ニナリッチ まとめ売り 4点 バニティバッグ 長財布 二つ折り財布 ジラフ柄 赤"),
+])
+def test_relecture_02_01_garde(article, titre):
+    assert correspond(ARTICLES[article], L(titre, price=60000), EXCL)

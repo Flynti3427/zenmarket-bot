@@ -114,6 +114,7 @@ exclusions_globales:
   - 様】専用    # même chose (« 【けけ様】専用COACH 長財布 … »)
   - さん専用    # même chose avec « さん » (« リコピンさん専用、CELINE トリオンフ … »)
   - チェーンのみ  # chaîne seule (« チェーンウォレット 長財布. チェーンのみ »)
+  - 【専用】    # « 【専用】GUCCI ★ 二つ折り財布 » : annonce réservée à un acheteur précis, pas achetable
 
 articles:
   # =========== TABLEAU 1 : prix selon l'état (5/10 et 8/10) ===========
@@ -425,7 +426,7 @@ articles:
   - nom: Bottega Veneta Cassette
     recherches: [ボッテガヴェネタ カセット]
     doit_contenir: [カセット, cassette]
-    exclure: [財布, ポーチ, ウォレット, ジップアラウンド, カードケース, コインケース, フラグメントケース, 小銭入れ, パスケース, 二つ折り, 三つ折り, ラウンドファスナー, コインパース, ベルト, 二つ折, お札入れ, カセットテープ, ラウドファスナー]   # ラウドファスナー : wallet zippé, faute de frappe de ラウンドファスナー ; お札入れ : porte-billets ; カセットテープ : cassettes audio ; 二つ折 : wallet « 二つ折 » sans り ; コインパース, ベルト : porte-monnaie, ceinture ; 三つ折り : wallet Cassette
+    exclure: [財布, ポーチ, ウォレット, ジップアラウンド, カードケース, コインケース, フラグメントケース, 小銭入れ, パスケース, 二つ折り, 三つ折り, ラウンドファスナー, コインパース, ベルト, 二つ折, お札入れ, カセットテープ, ラウドファスナー, 名刺入れ]   # 名刺入れ : porte-cartes de visite « 名刺入れ美品 カセット » ; ラウドファスナー : wallet zippé, faute de frappe de ラウンドファスナー ; お札入れ : porte-billets ; カセットテープ : cassettes audio ; 二つ折 : wallet « 二つ折 » sans り ; コインパース, ベルト : porte-monnaie, ceinture ; 三つ折り : wallet Cassette
     prix_min_jpy: 15000
     profil: sac
     achat:   { moyen: 350 }
@@ -516,7 +517,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ディオール, dior]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ, リモワ, ディオール フラグメントケース, ロエベ, 小物用保存袋, スマホカバー, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ボストンハンドバッグ, レザー風]   # レザー風 : objet promo « レザー風 ウォレット型 » (simili-cuir, pas un vrai portefeuille) ; バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 小物用保存袋 : lot de 2 dustbags « 折財布・小物用保存袋 2枚組 » ; スマホカバー : étui de téléphone « フォンホルダー » ; ロエベ : wallet Loewe avec « DIOR » en mot-clé ; ディオール フラグメントケース : porte-cartes « フラグメントケース » ; リモワ : étui aluminium Dior × Rimowa « パーソナルクラッチ », pas un portefeuille ; マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 財布2点, カードホルダー, 名刺入れ, ギフトボックス 布袋, マグセーフ, リモワ, ディオール フラグメントケース, ロエベ, 小物用保存袋, スマホカバー, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ボストンハンドバッグ, レザー風, 箱 財布]   # 箱 財布 : boîte seule « DIOR 箱　財布 » ; レザー風 : objet promo « レザー風 ウォレット型 » (simili-cuir, pas un vrai portefeuille) ; バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; 小物用保存袋 : lot de 2 dustbags « 折財布・小物用保存袋 2枚組 » ; スマホカバー : étui de téléphone « フォンホルダー » ; ロエベ : wallet Loewe avec « DIOR » en mot-clé ; ディオール フラグメントケース : porte-cartes « フラグメントケース » ; リモワ : étui aluminium Dior × Rimowa « パーソナルクラッチ », pas un portefeuille ; マグセーフ : porte-cartes MagSafe pour téléphone ; ギフトボックス 布袋 : boîte cadeau + dustbag seuls ; 名刺入れ : lot « バッグ / シャネル財布 / エルメス名刺入れ » ; カードホルダー : porte-cartes ; 財布2点 : lot de 2 portefeuilles de marques différentes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -552,7 +553,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [サンローラン, サン ローラン, saint laurent, saintlaurent, ysl]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, フラグメントケース, ショルダーバッグ変換, 二つ折り名刺入れ, paris パスケース, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ショルダーバッグ ピーブイシー]   # バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; paris パスケース : étui pass / porte-cartes (pas « パスケース付き 長財布 ») ; ショルダーバッグ変換 : kit insert + sangle pour transformer un wallet en sac ; 二つ折り名刺入れ : porte-cartes de visite ; フラグメントケース : porte-cartes
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, フラグメントケース, ショルダーバッグ変換, 二つ折り名刺入れ, paris パスケース, バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ, ショルダーバッグ ピーブイシー, furla]   # furla : lot « カルティエ 保存袋 冊子 FURLA 財布 YSL 本体のみ » (dustbag, livret, wallet Furla) ; バッグ 財布, バックパック, クロスボディ, ショルダーハンドバッグ, トートバッグ… : sacs d'un vendeur qui ajoute « 財布 » au titre (« ショルダークロスボディーバッグ 財布 レザー … AE073 ») ; paris パスケース : étui pass / porte-cartes (pas « パスケース付き 長財布 ») ; ショルダーバッグ変換 : kit insert + sangle pour transformer un wallet en sac ; 二つ折り名刺入れ : porte-cartes de visite ; フラグメントケース : porte-cartes
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -576,7 +577,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [ボッテガ, bottega]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ, トミーヒルフィガー, フラグメントケース, 名刺入れ]   # 名刺入れ : porte-cartes de visite « 財布 カード入れ 名刺入れ » ; フラグメントケース : porte-cartes ; トミーヒルフィガー : wallet Tommy Hilfiger avec « ボッテガヴェネタ » en mot-clé ; ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, 風の, チャート風, ボックス+ダストバッグ, トミーヒルフィガー, フラグメントケース, 名刺入れ, クラッチバッグ]   # クラッチバッグ : pochette « 財布にも♪大容量★BOTTEGA VENETAクラッチバッグ » ; 名刺入れ : porte-cartes de visite « 財布 カード入れ 名刺入れ » ; フラグメントケース : porte-cartes ; トミーヒルフィガー : wallet Tommy Hilfiger avec « ボッテガヴェネタ » en mot-clé ; ボックス+ダストバッグ : boîte + dustbag seuls ; « イントレチャート風 » : imitation du tressage, pas Bottega
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -588,7 +589,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [セリーヌ, celine, céline, トリオンフ]   # la marque doit être dans le titre
-    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ, フラグメントケース, pouch]   # pouch : pochette « SMALL POUCH WITH STRAP » ; フラグメントケース : porte-cartes ; 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
+    exclure: [ポーチ, キーケース, カードケース, コインケース, まとめ, セット, ベルトバッグ, クラッチバッグ, ミニカバ, 財布 ボックス, 名刺入れ, フラグメントケース, pouch, カードホルダー, カード ホルダー]   # カードホルダー, カード ホルダー : porte-cartes « トリオンフ キャンバス カード ホルダー 財布 » ; pouch : pochette « SMALL POUCH WITH STRAP » ; フラグメントケース : porte-cartes ; 名刺入れ : porte-cartes de visite ; 財布 ボックス : boîte de wallet seule ; pochette « 長財布収納可能 », pas un portefeuille ; ミニカバ : sac Mini Cabas
     prix_min_jpy: 1000
     profil: petit
     achat: {}
@@ -640,7 +641,7 @@ articles:
     doit_contenir: [財布, ウォレット, wallet]
     doit_contenir_aussi:
       - [まとめ, セット, 点, lot]
-    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア, ハリーポッター, フルセット, iphone, 鬼滅, 一点物, サンリオ, バインダー]   # バインダー : classeurs « バインダー財布 » (papeterie, pas de marque) ; サンリオ : goodies Sanrio « サンリオ 財布 5点セット » ; 一点物 : « pièce unique » (contient 点), un seul wallet, pas un lot ; iphone : coque de téléphone avec porte-cartes ; 鬼滅 : goodies Demon Slayer ; ハリーポッター : goodies Harry Potter ; フルセット : un seul article « avec tous ses accessoires », pas un lot ; ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
+    exclure: [ポーチ, ノーブランド, ちいかわ, ハローキティ, モンチッチ, イルブセット, トレカ, カセット, ペンライト, グッズ, 付録, ディズニー, フォトカード, キャラクター財布, ズートピア, ハリーポッター, フルセット, iphone, 鬼滅, 一点物, サンリオ, バインダー, まとめ割]   # まとめ割 : « remise si achat groupé » sur un seul wallet (« 【まとめ割】 … ミニ財布 ») ; バインダー : classeurs « バインダー財布 » (papeterie, pas de marque) ; サンリオ : goodies Sanrio « サンリオ 財布 5点セット » ; 一点物 : « pièce unique » (contient 点), un seul wallet, pas un lot ; iphone : coque de téléphone avec porte-cartes ; 鬼滅 : goodies Demon Slayer ; ハリーポッター : goodies Harry Potter ; フルセット : un seul article « avec tous ses accessoires », pas un lot ; ズートピア : goodies Disney Zootopie ; キャラクター財布 : wallets de personnages (pas de marque) ; ディズニー : wallets Disney ; フォトカード : goodies K-pop ; グッズ : goodies d'anime (呪術廻戦) ; 付録 : cadeaux de magazine ; ペンライト : goodies d'idoles ; goodies de personnage ; トレカ = cartes à collectionner (goodies K-pop) ; イルブセット contient « セット » sans être un lot ; カセット (Bottega Cassette) contient « セット » sans être un lot
     prix_min_jpy: 3000
     profil: lot
     achat: {}
